@@ -15,11 +15,6 @@ export const residentialPages = [
     image: "/media/service-header-commercial-service-upgrades.jpg",
   },
   {
-    path: "/residential-services/bucket-truck",
-    title: "Residential Bucket Truck",
-    image: null,
-  },
-  {
     path: "/residential-services/exterior-lighting",
     title: "Residential Exterior Lighting",
     image: "/media/service-header-residential.jpg",
