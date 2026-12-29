@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element -- Source image crops and responsive sizes are intentional. */
 
 import Link from "next/link";
+import { business } from "./business";
 
 export function Header() {
   return (
@@ -867,7 +868,8 @@ export function ProjectGallery() {
 }
 
 export function Footer() {
-  const facebookPage = "https://www.facebook.com/profile.php?id=100083474132272";
+  const { streetAddress, addressLocality, addressRegion, postalCode } = business.address;
+  const facebookPage = business.social.facebook;
   const facebookFeed = new URL("https://www.facebook.com/plugins/page.php");
   facebookFeed.search = new URLSearchParams({
     href: facebookPage,
@@ -894,10 +896,10 @@ export function Footer() {
                 </Link>
               </div>
               <div className="et_pb_module et_pb_text et_pb_text_0_tb_footer et_pb_text_align_left et_pb_bg_layout_light">
-                <div className="et_pb_text_inner">{"485 Hanover Street Meriden, CT 06451"}</div>
+                <div className="et_pb_text_inner">{`${streetAddress} ${addressLocality}, ${addressRegion} ${postalCode}`}</div>
               </div>
               <div className="et_pb_module et_pb_text et_pb_text_1_tb_footer et_clickable et_pb_text_align_left et_pb_bg_layout_light">
-                <div className="et_pb_text_inner">{"Phone: (475) 559-8017"}</div>
+                <div className="et_pb_text_inner">Phone: {business.phone.display}</div>
               </div>
               <div className="et_pb_module et_pb_code et_pb_code_0_tb_footer">
                 <div className="et_pb_code_inner">
@@ -908,12 +910,12 @@ export function Footer() {
                       </a>
                     </li>
                     <li>
-                      <a href="https://www.instagram.com/powerproselectricalservices/?hl=en" target="_blank" rel="noopener noreferrer">
+                      <a href={business.social.instagram} target="_blank" rel="noopener noreferrer">
                         <img decoding="async" src="/media/icon_social_instagram.svg" alt="Instagram" />
                       </a>
                     </li>
                     <li>
-                      <a href="https://www.tiktok.com/@power.pros.electri8?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener noreferrer">
+                      <a href={business.social.tiktok} target="_blank" rel="noopener noreferrer">
                         <img decoding="async" src="/media/icon_social_tiktok.svg" alt="TikTok" />
                       </a>
                     </li>

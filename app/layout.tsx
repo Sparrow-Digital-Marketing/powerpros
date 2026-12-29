@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { WebsiteSchema } from "./structured-data";
 
 export const metadata: Metadata = {
   title: "Commercial Electrical Contractor in CT | Power Pros",
@@ -18,6 +19,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <link rel="stylesheet" href="/home-interactions.css" />
       </head>
       <body className="home wp-singular page-template-default page page-id-16 wp-theme-Divi et-tb-has-template et-tb-has-header et-tb-has-footer metaslider-plugin et_pb_button_helper_class et_cover_background et_pb_gutter osx et_pb_gutters3 et_pb_pagebuilder_layout et_no_sidebar et_divi_theme et-db">
+        <WebsiteSchema />
         {children}
       </body>
     </html>

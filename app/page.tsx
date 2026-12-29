@@ -1,3 +1,5 @@
+import { business } from "./business";
+import { electricianId, StructuredData, websiteId } from "./structured-data";
 import {
   CompanyIntroduction,
   FeaturedServices,
@@ -11,9 +13,32 @@ import {
 } from "./home-sections";
 import { HomeInteractions } from "./home-interactions";
 
+const electricianSchema = {
+  "@type": "Electrician",
+  "@id": electricianId,
+  name: business.name,
+  url: business.url,
+  telephone: business.phone.international,
+  address: { "@type": "PostalAddress", ...business.address },
+  areaServed: { "@type": "State", name: "Connecticut" },
+  logo: new URL("/media/PowerPros_logo01.png", business.url).href,
+  sameAs: Object.values(business.social),
+};
+
+const homepageSchema = {
+  "@type": "WebPage",
+  "@id": business.url + "#webpage",
+  url: business.url,
+  name: "Commercial Electrical Contractor in Connecticut",
+  inLanguage: "en-US",
+  isPartOf: { "@id": websiteId },
+  mainEntity: { "@id": electricianId },
+};
+
 export default function Home() {
   return (
     <div id="page-container">
+      <StructuredData nodes={[homepageSchema, electricianSchema]} />
       <div id="et-boc" className="et-boc">
         <Header />
         <div id="et-main-area">
