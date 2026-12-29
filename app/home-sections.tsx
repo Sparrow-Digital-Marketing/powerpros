@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { business } from "./business";
 
-export function Header() {
+export function Header({ contactHref = "#quote" }: { contactHref?: string } = {}) {
   return (
     <header className="et-l et-l--header">
       <div className="et_builder_inner_content et_pb_gutters3">
@@ -52,51 +52,51 @@ export function Header() {
                             </ul>
                           </li>
                           <li className="et_pb_menu_page_id-306 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-309">
-                            <a href="https://powerproselstg.wpenginepowered.com/residential-services/" target="_blank" rel="noopener noreferrer">{"Residential Services"}</a>
+                            <Link href="/residential-services">{"Residential Services"}</Link>
                             <ul className="sub-menu">
                               <li className="et_pb_menu_page_id-520 menu-item menu-item-type-post_type menu-item-object-page menu-item-546">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/new-build/" target="_blank" rel="noopener noreferrer">{"New build"}</a>
+                                <Link href="/residential-services/new-build">{"New build"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-526 menu-item menu-item-type-post_type menu-item-object-page menu-item-547">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/service-upgrades/" target="_blank" rel="noopener noreferrer">{"Service Upgrades"}</a>
+                                <Link href="/residential-services/service-upgrades">{"Service Upgrades"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-531 menu-item menu-item-type-post_type menu-item-object-page menu-item-543">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/bucket-truck/" target="_blank" rel="noopener noreferrer">{"Bucket Truck"}</a>
+                                <Link href="/residential-services/bucket-truck">{"Bucket Truck"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-535 menu-item menu-item-type-post_type menu-item-object-page menu-item-544">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/exterior-lighting/" target="_blank" rel="noopener noreferrer">{"Exterior Lighting"}</a>
+                                <Link href="/residential-services/exterior-lighting">{"Exterior Lighting"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-539 menu-item menu-item-type-post_type menu-item-object-page menu-item-545">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/interior-lighting/" target="_blank" rel="noopener noreferrer">{"Interior Lighting"}</a>
+                                <Link href="/residential-services/interior-lighting">{"Interior Lighting"}</Link>
                               </li>
                             </ul>
                           </li>
                           <li className="et_pb_menu_page_id-44 menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-44">
-                            <a href="#projects">{"Projects"}</a>
+                            <Link href="/projects">{"Projects"}</Link>
                             <ul className="sub-menu">
                               <li className="et_pb_menu_page_id-402 menu-item menu-item-type-post_type menu-item-object-page menu-item-416">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/commercial/" target="_blank" rel="noopener noreferrer">{"Commercial"}</a>
+                                <Link href="/projects/commercial">{"Commercial"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-430 menu-item menu-item-type-post_type menu-item-object-page menu-item-516">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/county-and-state/" target="_blank" rel="noopener noreferrer">{"County & State"}</a>
+                                <Link href="/projects/county-and-state">{"County & State"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-398 menu-item menu-item-type-post_type menu-item-object-page menu-item-418">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/health-fitness/" target="_blank" rel="noopener noreferrer">{"Health & Fitness"}</a>
+                                <Link href="/projects/health-fitness">{"Health & Fitness"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-404 menu-item menu-item-type-post_type menu-item-object-page menu-item-415">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/project-management/" target="_blank" rel="noopener noreferrer">{"Project Management"}</a>
+                                <Link href="/projects/project-management">{"Project Management"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-406 menu-item menu-item-type-post_type menu-item-object-page menu-item-414">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/real-estate-development/" target="_blank" rel="noopener noreferrer">{"Real Estate Development"}</a>
+                                <Link href="/projects/real-estate-development">{"Real Estate Development"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-408 menu-item menu-item-type-post_type menu-item-object-page menu-item-413">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/residential/" target="_blank" rel="noopener noreferrer">{"Residential"}</a>
+                                <Link href="/projects/residential">{"Residential"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-354 menu-item menu-item-type-post_type menu-item-object-page menu-item-374">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/restaurant/" target="_blank" rel="noopener noreferrer">{"Restaurant"}</a>
+                                <Link href="/projects/restaurant">{"Restaurant"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-410 menu-item menu-item-type-post_type menu-item-object-page menu-item-412">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/retail/" target="_blank" rel="noopener noreferrer">{"Retail"}</a>
+                                <Link href="/projects/retail">{"Retail"}</Link>
                               </li>
                             </ul>
                           </li>
@@ -104,7 +104,7 @@ export function Header() {
                             <a href="#">{"FAQs"}</a>
                           </li>
                           <li className="et_pb_menu_page_id-46 menu-item menu-item-type-custom menu-item-object-custom menu-item-46">
-                            <a href="#quote">{"Contact"}</a>
+                            <Link href={contactHref}>{"Contact"}</Link>
                           </li>
                         </ul>
                       </nav>
@@ -140,51 +140,51 @@ export function Header() {
                             </ul>
                           </li>
                           <li className="et_pb_menu_page_id-306 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-309">
-                            <a href="https://powerproselstg.wpenginepowered.com/residential-services/" rel="noopener noreferrer" target="_blank">{"Residential Services"}</a>
+                            <Link href="/residential-services">{"Residential Services"}</Link>
                             <ul className="sub-menu">
                               <li className="et_pb_menu_page_id-520 menu-item menu-item-type-post_type menu-item-object-page menu-item-546">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/new-build/" rel="noopener noreferrer" target="_blank">{"New build"}</a>
+                                <Link href="/residential-services/new-build">{"New build"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-526 menu-item menu-item-type-post_type menu-item-object-page menu-item-547">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/service-upgrades/" rel="noopener noreferrer" target="_blank">{"Service Upgrades"}</a>
+                                <Link href="/residential-services/service-upgrades">{"Service Upgrades"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-531 menu-item menu-item-type-post_type menu-item-object-page menu-item-543">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/bucket-truck/" rel="noopener noreferrer" target="_blank">{"Bucket Truck"}</a>
+                                <Link href="/residential-services/bucket-truck">{"Bucket Truck"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-535 menu-item menu-item-type-post_type menu-item-object-page menu-item-544">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/exterior-lighting/" rel="noopener noreferrer" target="_blank">{"Exterior Lighting"}</a>
+                                <Link href="/residential-services/exterior-lighting">{"Exterior Lighting"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-539 menu-item menu-item-type-post_type menu-item-object-page menu-item-545">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/interior-lighting/" rel="noopener noreferrer" target="_blank">{"Interior Lighting"}</a>
+                                <Link href="/residential-services/interior-lighting">{"Interior Lighting"}</Link>
                               </li>
                             </ul>
                           </li>
                           <li className="et_pb_menu_page_id-44 menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-44">
-                            <a href="#projects">{"Projects"}</a>
+                            <Link href="/projects">{"Projects"}</Link>
                             <ul className="sub-menu">
                               <li className="et_pb_menu_page_id-402 menu-item menu-item-type-post_type menu-item-object-page menu-item-416">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/commercial/" rel="noopener noreferrer" target="_blank">{"Commercial"}</a>
+                                <Link href="/projects/commercial">{"Commercial"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-430 menu-item menu-item-type-post_type menu-item-object-page menu-item-516">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/county-and-state/" rel="noopener noreferrer" target="_blank">{"County & State"}</a>
+                                <Link href="/projects/county-and-state">{"County & State"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-398 menu-item menu-item-type-post_type menu-item-object-page menu-item-418">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/health-fitness/" rel="noopener noreferrer" target="_blank">{"Health & Fitness"}</a>
+                                <Link href="/projects/health-fitness">{"Health & Fitness"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-404 menu-item menu-item-type-post_type menu-item-object-page menu-item-415">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/project-management/" rel="noopener noreferrer" target="_blank">{"Project Management"}</a>
+                                <Link href="/projects/project-management">{"Project Management"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-406 menu-item menu-item-type-post_type menu-item-object-page menu-item-414">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/real-estate-development/" rel="noopener noreferrer" target="_blank">{"Real Estate Development"}</a>
+                                <Link href="/projects/real-estate-development">{"Real Estate Development"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-408 menu-item menu-item-type-post_type menu-item-object-page menu-item-413">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/residential/" rel="noopener noreferrer" target="_blank">{"Residential"}</a>
+                                <Link href="/projects/residential">{"Residential"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-354 menu-item menu-item-type-post_type menu-item-object-page menu-item-374">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/restaurant/" rel="noopener noreferrer" target="_blank">{"Restaurant"}</a>
+                                <Link href="/projects/restaurant">{"Restaurant"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-410 menu-item menu-item-type-post_type menu-item-object-page menu-item-412">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/retail/" rel="noopener noreferrer" target="_blank">{"Retail"}</a>
+                                <Link href="/projects/retail">{"Retail"}</Link>
                               </li>
                             </ul>
                           </li>
@@ -192,7 +192,7 @@ export function Header() {
                             <a href="#">{"FAQs"}</a>
                           </li>
                           <li className="et_pb_menu_page_id-46 menu-item menu-item-type-custom menu-item-object-custom menu-item-46">
-                            <a href="#quote">{"Contact"}</a>
+                            <Link href={contactHref}>{"Contact"}</Link>
                           </li>
                         </ul>
                       </div>
@@ -253,51 +253,51 @@ export function Header() {
                             </ul>
                           </li>
                           <li className="et_pb_menu_page_id-306 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-309">
-                            <a href="https://powerproselstg.wpenginepowered.com/residential-services/" target="_blank" rel="noopener noreferrer">{"Residential Services"}</a>
+                            <Link href="/residential-services">{"Residential Services"}</Link>
                             <ul className="sub-menu">
                               <li className="et_pb_menu_page_id-520 menu-item menu-item-type-post_type menu-item-object-page menu-item-546">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/new-build/" target="_blank" rel="noopener noreferrer">{"New build"}</a>
+                                <Link href="/residential-services/new-build">{"New build"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-526 menu-item menu-item-type-post_type menu-item-object-page menu-item-547">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/service-upgrades/" target="_blank" rel="noopener noreferrer">{"Service Upgrades"}</a>
+                                <Link href="/residential-services/service-upgrades">{"Service Upgrades"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-531 menu-item menu-item-type-post_type menu-item-object-page menu-item-543">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/bucket-truck/" target="_blank" rel="noopener noreferrer">{"Bucket Truck"}</a>
+                                <Link href="/residential-services/bucket-truck">{"Bucket Truck"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-535 menu-item menu-item-type-post_type menu-item-object-page menu-item-544">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/exterior-lighting/" target="_blank" rel="noopener noreferrer">{"Exterior Lighting"}</a>
+                                <Link href="/residential-services/exterior-lighting">{"Exterior Lighting"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-539 menu-item menu-item-type-post_type menu-item-object-page menu-item-545">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/interior-lighting/" target="_blank" rel="noopener noreferrer">{"Interior Lighting"}</a>
+                                <Link href="/residential-services/interior-lighting">{"Interior Lighting"}</Link>
                               </li>
                             </ul>
                           </li>
                           <li className="et_pb_menu_page_id-44 menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-44">
-                            <a href="#projects">{"Projects"}</a>
+                            <Link href="/projects">{"Projects"}</Link>
                             <ul className="sub-menu">
                               <li className="et_pb_menu_page_id-402 menu-item menu-item-type-post_type menu-item-object-page menu-item-416">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/commercial/" target="_blank" rel="noopener noreferrer">{"Commercial"}</a>
+                                <Link href="/projects/commercial">{"Commercial"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-430 menu-item menu-item-type-post_type menu-item-object-page menu-item-516">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/county-and-state/" target="_blank" rel="noopener noreferrer">{"County & State"}</a>
+                                <Link href="/projects/county-and-state">{"County & State"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-398 menu-item menu-item-type-post_type menu-item-object-page menu-item-418">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/health-fitness/" target="_blank" rel="noopener noreferrer">{"Health & Fitness"}</a>
+                                <Link href="/projects/health-fitness">{"Health & Fitness"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-404 menu-item menu-item-type-post_type menu-item-object-page menu-item-415">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/project-management/" target="_blank" rel="noopener noreferrer">{"Project Management"}</a>
+                                <Link href="/projects/project-management">{"Project Management"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-406 menu-item menu-item-type-post_type menu-item-object-page menu-item-414">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/real-estate-development/" target="_blank" rel="noopener noreferrer">{"Real Estate Development"}</a>
+                                <Link href="/projects/real-estate-development">{"Real Estate Development"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-408 menu-item menu-item-type-post_type menu-item-object-page menu-item-413">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/residential/" target="_blank" rel="noopener noreferrer">{"Residential"}</a>
+                                <Link href="/projects/residential">{"Residential"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-354 menu-item menu-item-type-post_type menu-item-object-page menu-item-374">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/restaurant/" target="_blank" rel="noopener noreferrer">{"Restaurant"}</a>
+                                <Link href="/projects/restaurant">{"Restaurant"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-410 menu-item menu-item-type-post_type menu-item-object-page menu-item-412">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/retail/" target="_blank" rel="noopener noreferrer">{"Retail"}</a>
+                                <Link href="/projects/retail">{"Retail"}</Link>
                               </li>
                             </ul>
                           </li>
@@ -305,7 +305,7 @@ export function Header() {
                             <a href="#">{"FAQs"}</a>
                           </li>
                           <li className="et_pb_menu_page_id-46 menu-item menu-item-type-custom menu-item-object-custom menu-item-46">
-                            <a href="#quote">{"Contact"}</a>
+                            <Link href={contactHref}>{"Contact"}</Link>
                           </li>
                         </ul>
                       </nav>
@@ -341,51 +341,51 @@ export function Header() {
                             </ul>
                           </li>
                           <li className="et_pb_menu_page_id-306 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-309">
-                            <a href="https://powerproselstg.wpenginepowered.com/residential-services/" rel="noopener noreferrer" target="_blank">{"Residential Services"}</a>
+                            <Link href="/residential-services">{"Residential Services"}</Link>
                             <ul className="sub-menu">
                               <li className="et_pb_menu_page_id-520 menu-item menu-item-type-post_type menu-item-object-page menu-item-546">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/new-build/" rel="noopener noreferrer" target="_blank">{"New build"}</a>
+                                <Link href="/residential-services/new-build">{"New build"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-526 menu-item menu-item-type-post_type menu-item-object-page menu-item-547">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/service-upgrades/" rel="noopener noreferrer" target="_blank">{"Service Upgrades"}</a>
+                                <Link href="/residential-services/service-upgrades">{"Service Upgrades"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-531 menu-item menu-item-type-post_type menu-item-object-page menu-item-543">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/bucket-truck/" rel="noopener noreferrer" target="_blank">{"Bucket Truck"}</a>
+                                <Link href="/residential-services/bucket-truck">{"Bucket Truck"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-535 menu-item menu-item-type-post_type menu-item-object-page menu-item-544">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/exterior-lighting/" rel="noopener noreferrer" target="_blank">{"Exterior Lighting"}</a>
+                                <Link href="/residential-services/exterior-lighting">{"Exterior Lighting"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-539 menu-item menu-item-type-post_type menu-item-object-page menu-item-545">
-                                <a href="https://powerproselstg.wpenginepowered.com/residential-services/interior-lighting/" rel="noopener noreferrer" target="_blank">{"Interior Lighting"}</a>
+                                <Link href="/residential-services/interior-lighting">{"Interior Lighting"}</Link>
                               </li>
                             </ul>
                           </li>
                           <li className="et_pb_menu_page_id-44 menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-44">
-                            <a href="#projects">{"Projects"}</a>
+                            <Link href="/projects">{"Projects"}</Link>
                             <ul className="sub-menu">
                               <li className="et_pb_menu_page_id-402 menu-item menu-item-type-post_type menu-item-object-page menu-item-416">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/commercial/" rel="noopener noreferrer" target="_blank">{"Commercial"}</a>
+                                <Link href="/projects/commercial">{"Commercial"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-430 menu-item menu-item-type-post_type menu-item-object-page menu-item-516">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/county-and-state/" rel="noopener noreferrer" target="_blank">{"County & State"}</a>
+                                <Link href="/projects/county-and-state">{"County & State"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-398 menu-item menu-item-type-post_type menu-item-object-page menu-item-418">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/health-fitness/" rel="noopener noreferrer" target="_blank">{"Health & Fitness"}</a>
+                                <Link href="/projects/health-fitness">{"Health & Fitness"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-404 menu-item menu-item-type-post_type menu-item-object-page menu-item-415">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/project-management/" rel="noopener noreferrer" target="_blank">{"Project Management"}</a>
+                                <Link href="/projects/project-management">{"Project Management"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-406 menu-item menu-item-type-post_type menu-item-object-page menu-item-414">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/real-estate-development/" rel="noopener noreferrer" target="_blank">{"Real Estate Development"}</a>
+                                <Link href="/projects/real-estate-development">{"Real Estate Development"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-408 menu-item menu-item-type-post_type menu-item-object-page menu-item-413">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/residential/" rel="noopener noreferrer" target="_blank">{"Residential"}</a>
+                                <Link href="/projects/residential">{"Residential"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-354 menu-item menu-item-type-post_type menu-item-object-page menu-item-374">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/restaurant/" rel="noopener noreferrer" target="_blank">{"Restaurant"}</a>
+                                <Link href="/projects/restaurant">{"Restaurant"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-410 menu-item menu-item-type-post_type menu-item-object-page menu-item-412">
-                                <a href="https://powerproselstg.wpenginepowered.com/projects/retail/" rel="noopener noreferrer" target="_blank">{"Retail"}</a>
+                                <Link href="/projects/retail">{"Retail"}</Link>
                               </li>
                             </ul>
                           </li>
@@ -393,7 +393,7 @@ export function Header() {
                             <a href="#">{"FAQs"}</a>
                           </li>
                           <li className="et_pb_menu_page_id-46 menu-item menu-item-type-custom menu-item-object-custom menu-item-46">
-                            <a href="#quote">{"Contact"}</a>
+                            <Link href={contactHref}>{"Contact"}</Link>
                           </li>
                         </ul>
                       </div>
@@ -484,15 +484,15 @@ export function FeaturedServices() {
           <div className="et_pb_module et_pb_blurb et_pb_blurb_2 et_pb_text_align_left et_pb_blurb_position_top et_pb_bg_layout_light">
             <div className="et_pb_blurb_content">
               <div className="et_pb_main_blurb_image">
-                <a href="https://powerproselstg.wpenginepowered.com/residential-services/" target="_blank" rel="noopener noreferrer" aria-label="Residential Services">
+                <Link href="/residential-services" aria-label="Residential Services">
                   <span className="et_pb_image_wrap et_pb_only_image_mode_wrap">
                     <img loading="lazy" decoding="async" width="272" height="272" src="/media/icon_01_residential-electrical.png" alt="" srcSet="/media/icon_01_residential-electrical.png 272w, /media/icon_01_residential-electrical-150x150.png 150w" sizes="(max-width: 272px) 100vw, 272px" className="et-waypoint et_pb_animation_off et_pb_animation_off_tablet et_pb_animation_off_phone wp-image-23" />
                   </span>
-                </a>
+                </Link>
               </div>
               <div className="et_pb_blurb_container">
                 <h4 className="et_pb_module_header">
-                  <a href="https://powerproselstg.wpenginepowered.com/residential-services/" target="_blank" rel="noopener noreferrer">{"Residential Services"}</a>
+                  <Link href="/residential-services">{"Residential Services"}</Link>
                 </h4>
                 <div className="et_pb_blurb_description">
                   <p>{"Our residential electricians handle wiring for new homes, electrical service upgrades, and interior and exterior lighting."}</p>
@@ -776,84 +776,84 @@ export function ProjectGallery() {
               <div className="et_pb_portfolio_items">
                 {" "}
                 <div id="post-91" className="et_pb_portfolio_item et_pb_grid_item project_category_restaurant et_pb_filterable_portfolio_item_0_0 post-91 project type-project status-publish has-post-thumbnail hentry project_category-restaurant">
-                  <a href="https://powerproselstg.wpenginepowered.com/project/restaurant/" target="_blank" rel="noopener noreferrer">
+                  <Link href="/project/restaurant">
                     <span className="et_portfolio_image">
                       <img loading="lazy" decoding="async" src="/media/projects_restaurant001-400x284.jpg" alt="Restaurant" className="" srcSet="/media/projects_restaurant001.jpg 479w, /media/projects_restaurant001-400x284.jpg 480w" sizes="(max-width:479px) 479px, 100vw " width="400" height="284" />
                       {" "}
                       <span className="et_overlay"></span>
                     {" "}
                     </span>
-                  </a>
+                  </Link>
                 </div>
                 <div id="post-93" className="et_pb_portfolio_item et_pb_grid_item project_category_retail project_category_storefronts et_pb_filterable_portfolio_item_0_1 post-93 project type-project status-publish has-post-thumbnail hentry project_category-retail project_category-storefronts">
-                  <a href="https://powerproselstg.wpenginepowered.com/project/storefronts/" target="_blank" rel="noopener noreferrer">
+                  <Link href="/project/storefronts">
                     <span className="et_portfolio_image">
                       <img loading="lazy" decoding="async" src="/media/projects_storefront001-400x284.jpg" alt="Storefronts" className="" srcSet="/media/projects_storefront001.jpg 479w, /media/projects_storefront001-400x284.jpg 480w" sizes="(max-width:479px) 479px, 100vw " width="400" height="284" />
                       {" "}
                       <span className="et_overlay"></span>
                     {" "}
                     </span>
-                  </a>
+                  </Link>
                 </div>
                 <div id="post-90" className="et_pb_portfolio_item et_pb_grid_item project_category_real-estate-development et_pb_filterable_portfolio_item_0_2 post-90 project type-project status-publish has-post-thumbnail hentry project_category-real-estate-development">
-                  <a href="https://powerproselstg.wpenginepowered.com/project/real-estate-development/" target="_blank" rel="noopener noreferrer">
+                  <Link href="/project/real-estate-development">
                     <span className="et_portfolio_image">
                       <img loading="lazy" decoding="async" src="/media/projects_real-estate001-400x284.jpg" alt="Real Estate Development" className="" srcSet="/media/projects_real-estate001.jpg 479w, /media/projects_real-estate001-400x284.jpg 480w" sizes="(max-width:479px) 479px, 100vw " width="400" height="284" />
                       {" "}
                       <span className="et_overlay"></span>
                     {" "}
                     </span>
-                  </a>
+                  </Link>
                 </div>
                 <div id="post-87" className="et_pb_portfolio_item et_pb_grid_item project_category_project-management et_pb_filterable_portfolio_item_0_3 post-87 project type-project status-publish has-post-thumbnail hentry project_category-project-management">
-                  <a href="https://powerproselstg.wpenginepowered.com/project/project-management/" target="_blank" rel="noopener noreferrer">
+                  <Link href="/project/project-management">
                     <span className="et_portfolio_image">
                       <img loading="lazy" decoding="async" src="/media/projects_project-management001-400x284.jpg" alt="Project Management" className="" srcSet="/media/projects_project-management001.jpg 479w, /media/projects_project-management001-400x284.jpg 480w" sizes="(max-width:479px) 479px, 100vw " width="400" height="284" />
                       {" "}
                       <span className="et_overlay"></span>
                     {" "}
                     </span>
-                  </a>
+                  </Link>
                 </div>
                 <div id="post-86" className="et_pb_portfolio_item et_pb_grid_item project_category_county-state project_category_industrial et_pb_filterable_portfolio_item_0_4 post-86 project type-project status-publish has-post-thumbnail hentry project_category-county-state project_category-industrial">
-                  <a href="https://powerproselstg.wpenginepowered.com/project/industrial/" target="_blank" rel="noopener noreferrer">
+                  <Link href="/project/industrial">
                     <span className="et_portfolio_image">
                       <img loading="lazy" decoding="async" src="/media/projects_industrial001-400x284.jpg" alt="Industrial" className="" srcSet="/media/projects_industrial001.jpg 479w, /media/projects_industrial001-400x284.jpg 480w" sizes="(max-width:479px) 479px, 100vw " width="400" height="284" />
                       {" "}
                       <span className="et_overlay"></span>
                     {" "}
                     </span>
-                  </a>
+                  </Link>
                 </div>
                 <div id="post-88" className="et_pb_portfolio_item et_pb_grid_item project_category_commercial project_category_office et_pb_filterable_portfolio_item_0_5 post-88 project type-project status-publish has-post-thumbnail hentry project_category-commercial project_category-office">
-                  <a href="https://powerproselstg.wpenginepowered.com/project/office/" target="_blank" rel="noopener noreferrer">
+                  <Link href="/project/office">
                     <span className="et_portfolio_image">
                       <img loading="lazy" decoding="async" src="/media/projects_office001-400x284.jpg" alt="Office" className="" srcSet="/media/projects_office001.jpg 479w, /media/projects_office001-400x284.jpg 480w" sizes="(max-width:479px) 479px, 100vw " width="400" height="284" />
                       {" "}
                       <span className="et_overlay"></span>
                     {" "}
                     </span>
-                  </a>
+                  </Link>
                 </div>
                 <div id="post-84" className="et_pb_portfolio_item et_pb_grid_item project_category_health-and-fitness et_pb_filterable_portfolio_item_0_6 post-84 project type-project status-publish has-post-thumbnail hentry project_category-health-and-fitness">
-                  <a href="https://powerproselstg.wpenginepowered.com/project/health-fitness/" target="_blank" rel="noopener noreferrer">
+                  <Link href="/project/health-fitness">
                     <span className="et_portfolio_image">
                       <img loading="lazy" decoding="async" src="/media/projects_health-fitness001-400x284.jpg" alt="Health &amp; Fitness" className="" srcSet="/media/projects_health-fitness001.jpg 479w, /media/projects_health-fitness001-400x284.jpg 480w" sizes="(max-width:479px) 479px, 100vw " width="400" height="284" />
                       {" "}
                       <span className="et_overlay"></span>
                     {" "}
                     </span>
-                  </a>
+                  </Link>
                 </div>
                 <div id="post-177" className="et_pb_portfolio_item et_pb_grid_item project_category_residential et_pb_filterable_portfolio_item_0_7 post-177 project type-project status-publish has-post-thumbnail hentry project_category-residential">
-                  <a href="https://powerproselstg.wpenginepowered.com/project/residential/" target="_blank" rel="noopener noreferrer">
+                  <Link href="/project/residential">
                     <span className="et_portfolio_image">
                       <img loading="lazy" decoding="async" src="/media/Electrical-wiring-work-construction-project-400x284.jpg" alt="Residential" className="" srcSet="/media/Electrical-wiring-work-construction-project.jpg 479w, /media/Electrical-wiring-work-construction-project-400x284.jpg 480w" sizes="(max-width:479px) 479px, 100vw " width="400" height="284" />
                       {" "}
                       <span className="et_overlay"></span>
                     {" "}
                     </span>
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -942,12 +942,12 @@ export function Footer() {
                       <Link href="/commercial-services">{"Commercial Services"}</Link>
                     </li>
                     <li>
-                      <a href="https://powerproselstg.wpenginepowered.com/residential-services/" target="_blank" rel="noopener noreferrer">{"Residential Services"}</a>
+                      <Link href="/residential-services">{"Residential Services"}</Link>
                     </li>
-                    <li>{"Projects"}</li>
+                    <li><Link href="/projects">Projects</Link></li>
                     <li>{"FAQs"}</li>
                     <li>{"Careers"}</li>
-                    <li>{"Contact"}</li>
+                    <li><Link href="/#quote">Contact</Link></li>
                   </ul>
                 </div>
               </div>
@@ -961,15 +961,15 @@ export function Footer() {
               <div className="et_pb_module et_pb_text et_pb_text_3_tb_footer footer__list et_pb_text_align_left et_pb_bg_layout_light">
                 <div className="et_pb_text_inner">
                   <ul className="arrow-list">
-                    <li>{"Commercial"}</li>
-                    <li>{"County & State"}</li>
-                    <li>{"Health & Fitness"}</li>
-                    <li>{"Lighting"}</li>
-                    <li>{"Project Management"}</li>
-                    <li>{"Real Estate Development"}</li>
-                    <li>{"Residential"}</li>
-                    <li>{"Restaurant"}</li>
-                    <li>{"Retail"}</li>
+                    <li><Link href="/projects/commercial">Commercial</Link></li>
+                    <li><Link href="/projects/county-and-state">County & State</Link></li>
+                    <li><Link href="/projects/health-fitness">Health & Fitness</Link></li>
+                    <li><Link href="/project_category/lighting">Lighting</Link></li>
+                    <li><Link href="/projects/project-management">Project Management</Link></li>
+                    <li><Link href="/projects/real-estate-development">Real Estate Development</Link></li>
+                    <li><Link href="/projects/residential">Residential</Link></li>
+                    <li><Link href="/projects/restaurant">Restaurant</Link></li>
+                    <li><Link href="/projects/retail">Retail</Link></li>
                   </ul>
                 </div>
               </div>
@@ -995,7 +995,7 @@ export function Footer() {
                   <ul style={{"padding": "0", "display": "flex", "gap": "16px"}}>
                     <li>{"Privacy Policy"}</li>
                     <li>{"Terms & Conditions"}</li>
-                    <li>{"SiteMap"}</li>
+                    <li><Link href="/sitemap.xml" prefetch={false}>Sitemap</Link></li>
                   </ul>
                 </div>
               </div>

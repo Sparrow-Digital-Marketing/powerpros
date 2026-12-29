@@ -6,16 +6,15 @@ import { HomeInteractions } from "../home-interactions";
 import { Footer, Header, QuoteForm } from "../home-sections";
 import { electricianId, StructuredData, websiteId } from "../structured-data";
 import {
-  commercialGallery,
   commercialOverview,
   commercialPath,
   commercialServicePath,
   commercialServices,
-  commercialSourceCopy,
   serviceHeroImage,
   type CommercialService,
 } from "./content";
 import styles from "./commercial.module.css";
+import { ServiceCopy, ServiceGallery, ServiceHero } from "../service-sections";
 
 function pageDetails(service?: CommercialService) {
   return {
@@ -88,22 +87,6 @@ function CommercialCards() {
   );
 }
 
-function CommercialGallery() {
-  return (
-    <section className="et_pb_fullwidth_section">
-      <div className="metaslider" role="region" aria-label="Commercial electrical project photo carousel" tabIndex={0}>
-        <ul className="slides" aria-live="off">
-          {commercialGallery.map(([image, alt], index) => (
-            <li key={`${index}-${image}`}>
-              <Image src={`/media/${image}`} alt={alt} width={380} height={380} sizes="(max-width: 760px) 50vw, 380px" />
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  );
-}
-
 export function CommercialPage({ service }: { service?: CommercialService }) {
   const { title, image } = pageDetails(service);
   return (
@@ -113,30 +96,10 @@ export function CommercialPage({ service }: { service?: CommercialService }) {
         <Header />
         <div id="et-main-area">
           <main id="main-content" className={styles.page}>
-            <div className={service ? styles.serviceHero : styles.hero}>
-              <Image src={image} alt="" fill sizes="100vw" preload />
-              <div className={styles.heroTitle}>
-                <h1>{title}</h1>
-              </div>
-            </div>
+            <ServiceHero title={title} image={image} titleBand={!service} />
             {!service && <CommercialCards />}
-            <div className={styles.copy}>
-              <div><p>{commercialSourceCopy}</p></div>
-              <div>
-                <p>{commercialSourceCopy}</p>
-                {service && "video" in service && (
-                  <iframe
-                    className={styles.video}
-                    title="Commercial New Build video"
-                    src={service.video}
-                    loading="lazy"
-                    allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-                    allowFullScreen
-                  />
-                )}
-              </div>
-            </div>
-            {service && <CommercialGallery />}
+            <ServiceCopy video={service && "video" in service ? service.video : undefined} />
+            {service && <ServiceGallery label="Commercial electrical project photo carousel" />}
             <div className="et-l et-l--post"><QuoteForm /></div>
           </main>
           <Footer />
