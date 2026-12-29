@@ -98,3 +98,16 @@ button.mobile_menu_bar {
     height: 298px;
   }
 }
+
+@media (max-width: 980px) {
+  /* Keep the stacked introduction in the document flow. */
+  .et-db #et-boc .et-l .et_pb_section_3 {
+    min-height: 0;
+  }
+
+  .et-db #et-boc .et-l .et_pb_section_3 .et_pb_row_2 {
+    inset: auto !important;
+    position: relative !important;
+    transform: none !important;
+  }
+}
