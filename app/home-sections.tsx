@@ -518,9 +518,6 @@ export function PhotoCarousel() {
                   <li className="slide-102 ms-image" aria-roledescription="slide" data-date="2026-03-31 08:31:08" data-filename="electrical-services-gallery01_07-380x380.jpg" data-slide-type="image">
                     <img loading="lazy" decoding="async" src="/media/electrical-services-gallery01_07-380x380.jpg" height="380" width="380" alt="Carousel Slideshow" className="slider-101 slide-102 msDefaultImage" title="Carousel Slideshow" />
                   </li>
-                  <li className="slide-104 ms-image" aria-roledescription="slide" data-date="2026-03-31 08:31:14" data-filename="electrical-services-gallery01_06-380x380.jpg" data-slide-type="image">
-                    <img loading="lazy" decoding="async" src="/media/electrical-services-gallery01_06-380x380.jpg" height="380" width="380" alt="Carousel Slideshow" className="slider-101 slide-104 msDefaultImage" title="Carousel Slideshow" />
-                  </li>
                   <li className="slide-106 ms-image" aria-roledescription="slide" data-date="2026-03-31 08:31:19" data-filename="electrical-services-gallery01_05-380x380.jpg" data-slide-type="image">
                     <img loading="lazy" decoding="async" src="/media/electrical-services-gallery01_05-380x380.jpg" height="380" width="380" alt="Carousel Slideshow" className="slider-101 slide-106 msDefaultImage" title="Carousel Slideshow" />
                   </li>
