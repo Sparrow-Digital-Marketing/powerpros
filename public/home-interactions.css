@@ -22,6 +22,9 @@ button.mobile_menu_bar {
 
 .mobile_nav.opened .et_mobile_menu {
   display: block;
+  max-height: calc(100dvh - 90px);
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
 }
 
 .et_pb_fullwidth_section .metaslider .slides {
@@ -61,7 +64,7 @@ button.mobile_menu_bar {
   clear: none;
   display: block;
   float: none;
-  margin: 0;
+  margin: 0 !important;
   width: auto;
 }
 
