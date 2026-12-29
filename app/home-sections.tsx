@@ -60,9 +60,6 @@ export function Header({ contactHref = "#quote" }: { contactHref?: string } = {}
                               <li className="et_pb_menu_page_id-526 menu-item menu-item-type-post_type menu-item-object-page menu-item-547">
                                 <Link href="/residential-services/service-upgrades">{"Service Upgrades"}</Link>
                               </li>
-                              <li className="et_pb_menu_page_id-531 menu-item menu-item-type-post_type menu-item-object-page menu-item-543">
-                                <Link href="/residential-services/bucket-truck">{"Bucket Truck"}</Link>
-                              </li>
                               <li className="et_pb_menu_page_id-535 menu-item menu-item-type-post_type menu-item-object-page menu-item-544">
                                 <Link href="/residential-services/exterior-lighting">{"Exterior Lighting"}</Link>
                               </li>
@@ -147,9 +144,6 @@ export function Header({ contactHref = "#quote" }: { contactHref?: string } = {}
                               </li>
                               <li className="et_pb_menu_page_id-526 menu-item menu-item-type-post_type menu-item-object-page menu-item-547">
                                 <Link href="/residential-services/service-upgrades">{"Service Upgrades"}</Link>
-                              </li>
-                              <li className="et_pb_menu_page_id-531 menu-item menu-item-type-post_type menu-item-object-page menu-item-543">
-                                <Link href="/residential-services/bucket-truck">{"Bucket Truck"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-535 menu-item menu-item-type-post_type menu-item-object-page menu-item-544">
                                 <Link href="/residential-services/exterior-lighting">{"Exterior Lighting"}</Link>
@@ -261,9 +255,6 @@ export function Header({ contactHref = "#quote" }: { contactHref?: string } = {}
                               <li className="et_pb_menu_page_id-526 menu-item menu-item-type-post_type menu-item-object-page menu-item-547">
                                 <Link href="/residential-services/service-upgrades">{"Service Upgrades"}</Link>
                               </li>
-                              <li className="et_pb_menu_page_id-531 menu-item menu-item-type-post_type menu-item-object-page menu-item-543">
-                                <Link href="/residential-services/bucket-truck">{"Bucket Truck"}</Link>
-                              </li>
                               <li className="et_pb_menu_page_id-535 menu-item menu-item-type-post_type menu-item-object-page menu-item-544">
                                 <Link href="/residential-services/exterior-lighting">{"Exterior Lighting"}</Link>
                               </li>
@@ -348,9 +339,6 @@ export function Header({ contactHref = "#quote" }: { contactHref?: string } = {}
                               </li>
                               <li className="et_pb_menu_page_id-526 menu-item menu-item-type-post_type menu-item-object-page menu-item-547">
                                 <Link href="/residential-services/service-upgrades">{"Service Upgrades"}</Link>
-                              </li>
-                              <li className="et_pb_menu_page_id-531 menu-item menu-item-type-post_type menu-item-object-page menu-item-543">
-                                <Link href="/residential-services/bucket-truck">{"Bucket Truck"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-535 menu-item menu-item-type-post_type menu-item-object-page menu-item-544">
                                 <Link href="/residential-services/exterior-lighting">{"Exterior Lighting"}</Link>
