@@ -892,10 +892,14 @@ export function Footer() {
                       </a>
                     </li>
                     <li>
-                      <img decoding="async" src="/media/icon_social_instagram.svg" alt="Instagram" />
+                      <a href="https://www.instagram.com/powerproselectricalservices/?hl=en" target="_blank" rel="noopener noreferrer">
+                        <img decoding="async" src="/media/icon_social_instagram.svg" alt="Instagram" />
+                      </a>
                     </li>
                     <li>
-                      <img decoding="async" src="/media/icon_social_tiktok.svg" alt="TikTok" />
+                      <a href="https://www.tiktok.com/@power.pros.electri8?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener noreferrer">
+                        <img decoding="async" src="/media/icon_social_tiktok.svg" alt="TikTok" />
+                      </a>
                     </li>
                     <li className="footer-social-review">
                       <a href="#">
