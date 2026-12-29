@@ -864,11 +864,24 @@ export function ProjectGallery() {
 }
 
 export function Footer() {
+  const facebookPage = "https://www.facebook.com/profile.php?id=100083474132272";
+  const facebookFeed = new URL("https://www.facebook.com/plugins/page.php");
+  facebookFeed.search = new URLSearchParams({
+    href: facebookPage,
+    tabs: "timeline",
+    width: "280",
+    height: "400",
+    small_header: "true",
+    adapt_container_width: "true",
+    hide_cover: "false",
+    show_facepile: "false",
+  }).toString();
+
   return (
     <footer className="et-l et-l--footer">
       <div className="et_builder_inner_content et_pb_gutters3">
         <div className="et_pb_section et_pb_section_0_tb_footer et_pb_with_background et_section_regular">
-          <div className="et_pb_with_border et_pb_row et_pb_row_0_tb_footer">
+          <div className="et_pb_with_border et_pb_row et_pb_row_0_tb_footer footer-with-feed">
             <div className="et_pb_column et_pb_column_1_4 et_pb_column_0_tb_footer et_pb_css_mix_blend_mode_passthrough">
               <div className="et_pb_module et_pb_image et_pb_image_0_tb_footer">
                 <Link href="/">
@@ -887,7 +900,7 @@ export function Footer() {
                 <div className="et_pb_code_inner">
                   <ul className="footer_social__list">
                     <li>
-                      <a href="https://www.facebook.com/profile.php?id=100083474132272" target="_blank" rel="noopener noreferrer">
+                      <a href={facebookPage} target="_blank" rel="noopener noreferrer">
                         <img decoding="async" src="/media/icon_social_fb.png" alt="Power Pros on Facebook" />
                       </a>
                     </li>
@@ -959,7 +972,19 @@ export function Footer() {
                 </div>
               </div>
             </div>
-            <div className="et_pb_column et_pb_column_1_4 et_pb_column_3_tb_footer et_pb_css_mix_blend_mode_passthrough et-last-child et_pb_column_empty"></div>
+            <div className="footer-facebook-feed">
+              <iframe
+                src={facebookFeed.href}
+                title="Power Pros Electrical Services Facebook feed"
+                width={280}
+                height={400}
+                loading="lazy"
+                allow="autoplay 'none'"
+              />
+              <a href={facebookPage} target="_blank" rel="noopener noreferrer">
+                View on Facebook
+              </a>
+            </div>
           </div>
           <div className="et_pb_row et_pb_row_1_tb_footer">
             <div className="et_pb_column et_pb_column_1_3 et_pb_column_4_tb_footer et_pb_css_mix_blend_mode_passthrough">
