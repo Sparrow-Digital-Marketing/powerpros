@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "POWER PROS | ELECTRICAL SERVICES, LLC",
+  title: "Commercial Electrical Contractor in CT | Power Pros",
   description:
-    "Power Pros provides commercial and residential electrical services throughout Connecticut.",
+    "Power Pros provides commercial electrical services in Connecticut, including tenant fit-outs, service upgrades, bucket truck work, and LED lighting retrofits.",
   icons: { icon: "/media/favicon.png" },
 };
 

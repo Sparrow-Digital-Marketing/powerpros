@@ -165,3 +165,40 @@ button.mobile_menu_bar {
     grid-template-columns: repeat(3, minmax(0, 1fr)) 280px;
   }
 }
+
+.et_pb_heading_1 .hero-tagline {
+  font-size: clamp(18px, 2.5vw, 32px);
+  font-weight: 200;
+  line-height: 1.4;
+  color: #fff;
+  text-align: center;
+}
+
+.hero-quote {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.hero-quote a {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 3px;
+  background: #e8cf29;
+  color: #00151e;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.hero-quote a:hover {
+  background: #fff;
+}
+
+#quote {
+  scroll-margin-top: 120px;
+}
+
+@media (max-width: 479px) {
+  .et_pb_heading_0 .et_pb_heading_container h1 {
+    font-size: clamp(28px, 8.4vw, 36px);
+  }
+}

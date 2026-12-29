@@ -416,13 +416,16 @@ export function Hero() {
         <div className="et_pb_column et_pb_column_4_4 et_pb_column_0 et_pb_css_mix_blend_mode_passthrough et-last-child">
           <div className="et_pb_module et_pb_heading et_pb_heading_0 et_pb_bg_layout_">
             <div className="et_pb_heading_container">
-              <h1 className="et_pb_module_heading">{"Professionalism, Consistency & Integrity"}</h1>
+              <h1 className="et_pb_module_heading">Commercial Electrical Contractor in Connecticut</h1>
             </div>
           </div>
           <div className="et_pb_module et_pb_heading et_pb_heading_1 et_pb_bg_layout_">
             <div className="et_pb_heading_container">
-              <h2 className="et_pb_module_heading">{"Providing exceptional service to meet all your electrical needs."}</h2>
+              <p className="et_pb_module_heading hero-tagline">Professionalism, Consistency &amp; Integrity</p>
             </div>
+          </div>
+          <div className="hero-quote">
+            <a href="#quote">Request a Commercial Quote</a>
           </div>
         </div>
       </div>
@@ -449,7 +452,7 @@ export function FeaturedServices() {
                   <a href="https://powerproselstg.wpenginepowered.com/commercial-services/bucket-truck/" target="_blank" rel="noopener noreferrer">{"Bucket Truck"}</a>
                 </h4>
                 <div className="et_pb_blurb_description">
-                  <p>{"This is where we’ll insert copy on this service. This is where we’ll insert copy on this service. This is where we’ll insert copy on this service. This is where we’ll insert copy on this service."}</p>
+                  <p>{"Bucket truck service gives our electricians access to elevated fixtures and hard-to-reach exterior wiring, including parking lot, site, and building lighting."}</p>
                 </div>
               </div>
             </div>
@@ -470,7 +473,7 @@ export function FeaturedServices() {
                   <a href="https://powerproselstg.wpenginepowered.com/commercial-services/" target="_blank" rel="noopener noreferrer">{"Commercial Services"}</a>
                 </h4>
                 <div className="et_pb_blurb_description">
-                  <p>{"This is where we’ll insert copy on this service. This is where we’ll insert copy on this service. This is where we’ll insert copy on this service. This is where we’ll insert copy on this service."}</p>
+                  <p>{"We work with general contractors, facility managers, and business owners on tenant fit-outs, new construction, electrical service upgrades, and LED lighting retrofits across Connecticut."}</p>
                 </div>
               </div>
             </div>
@@ -491,7 +494,7 @@ export function FeaturedServices() {
                   <a href="https://powerproselstg.wpenginepowered.com/residential-services/" target="_blank" rel="noopener noreferrer">{"Residential Services"}</a>
                 </h4>
                 <div className="et_pb_blurb_description">
-                  <p>{"This is where we’ll insert copy on this service. This is where we’ll insert copy on this service. This is where we’ll insert copy on this service. This is where we’ll insert copy on this service."}</p>
+                  <p>{"Our residential electricians handle wiring for new homes, electrical service upgrades, and interior and exterior lighting."}</p>
                 </div>
               </div>
             </div>
@@ -715,7 +718,7 @@ export function QuoteForm() {
         <div className="et_pb_column et_pb_column_4_4 et_pb_column_12 et_pb_css_mix_blend_mode_passthrough et-last-child">
           <div className="et_pb_module et_pb_heading et_pb_heading_2 et_pb_bg_layout_">
             <div className="et_pb_heading_container">
-              <h1 className="et_pb_module_heading">{"Get A Quote"}</h1>
+              <h2 className="et_pb_module_heading">Get a Quote</h2>
             </div>
           </div>
           <div className="et_pb_module et_pb_code et_pb_code_0">
