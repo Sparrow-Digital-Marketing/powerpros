@@ -111,3 +111,11 @@ button.mobile_menu_bar {
     transform: none !important;
   }
 }
+
+.footer_social__list {
+  flex-wrap: wrap;
+}
+
+.footer_social__list .footer-social-review {
+  flex-basis: 100%;
+}

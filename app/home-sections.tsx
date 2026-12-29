@@ -892,11 +892,12 @@ export function Footer() {
                       </a>
                     </li>
                     <li>
-                      <a href="https://www.bbb.org/us/ct/wallingford/profile/electrician/power-pros-electrical-services-llc-0111-110079130" target="_blank" rel="noopener noreferrer">
-                        <img decoding="async" src="/media/icon_social_bbb.png" alt="Power Pros on Better Business Bureau" />
-                      </a>
+                      <img decoding="async" src="/media/icon_social_instagram.svg" alt="Instagram" />
                     </li>
                     <li>
+                      <img decoding="async" src="/media/icon_social_tiktok.svg" alt="TikTok" />
+                    </li>
+                    <li className="footer-social-review">
                       <a href="#">
                         <img decoding="async" src="/media/give-a-google-review.png" alt="Give a Google review" />
                       </a>
