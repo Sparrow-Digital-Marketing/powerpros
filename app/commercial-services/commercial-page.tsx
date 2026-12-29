@@ -115,10 +115,7 @@ export function CommercialPage({ service }: { service?: CommercialService }) {
           <main id="main-content" className={styles.page}>
             <div className={service ? styles.serviceHero : styles.hero}>
               <Image src={image} alt="" fill sizes="100vw" preload />
-              <div
-                className={styles.heroTitle}
-                data-image-shade={service?.slug === "exterior-lighting" ? "true" : undefined}
-              >
+              <div className={styles.heroTitle}>
                 <h1>{title}</h1>
               </div>
             </div>

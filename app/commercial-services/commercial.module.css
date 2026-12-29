@@ -25,13 +25,12 @@
   width: 100%;
   padding: 40px 5%;
   text-align: center;
-  background: rgb(0 0 0 / 40%);
+  text-shadow: 0 1px 4px rgb(0 0 0 / 80%);
 }
 
-/* The exterior lighting photo already has a dark band behind its title. */
-.heroTitle[data-image-shade="true"] {
-  background: transparent;
-  text-shadow: 0 1px 4px rgb(0 0 0 / 80%);
+/* Only the overview photo needs a separate title band. */
+.hero .heroTitle {
+  background: rgb(0 0 0 / 40%);
 }
 
 .page .heroTitle h1 {
