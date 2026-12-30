@@ -1,6 +1,13 @@
+import type { CommercialInteriorLighting } from "./content";
 import styles from "./commercial.module.css";
 
-export function InteriorLightingCopy() {
+const formatServices = new Intl.ListFormat("en-US", { style: "long", type: "conjunction" });
+
+export function InteriorLightingCopy({
+  serviceCatalog,
+}: {
+  serviceCatalog: CommercialInteriorLighting["serviceCatalog"];
+}) {
   return (
     <div className={styles.copy}>
       <div className={styles.serviceBodyCopy}>
@@ -26,12 +33,12 @@ export function InteriorLightingCopy() {
       </div>
 
       <div className={styles.serviceBodyCopy}>
-        <h2>Energy-Efficient Commercial LED Lighting</h2>
+        <h2>{serviceCatalog.title}</h2>
         <p>
           Upgrading outdated fluorescent and incandescent fixtures to modern LED lighting can reduce electricity consumption and ongoing maintenance expenses. The U.S. Department of Energy identifies advanced lighting technologies and controls as valuable opportunities for commercial building energy savings.
         </p>
         <p>
-          Our commercial electricians provide lighting solutions incorporating occupancy sensors, dimming controls, recessed lighting, high-bay fixtures, emergency lighting, and exit signage. We also provide commercial electrical service upgrades and exterior lighting installations to support comprehensive property improvements.
+          Our commercial electricians provide lighting solutions incorporating {formatServices.format(serviceCatalog.items)}. We also provide commercial electrical service upgrades and exterior lighting installations to support comprehensive property improvements.
         </p>
 
         <h2>Your Connecticut Commercial Lighting Contractor</h2>

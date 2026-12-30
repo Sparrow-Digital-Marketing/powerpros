@@ -131,7 +131,7 @@ export function CommercialPage({ service }: { service?: CommercialService }) {
             ) : service?.slug === "exterior-lighting" ? (
               <ExteriorLightingCopy serviceCatalog={service.serviceCatalog} />
             ) : service?.slug === "interior-lighting" ? (
-              <InteriorLightingCopy />
+              <InteriorLightingCopy serviceCatalog={service.serviceCatalog} />
             ) : (
               <ServiceCopy
                 video={newBuild?.video}

@@ -163,6 +163,18 @@ export const commercialServices = [
     slug: "interior-lighting",
     title: "Commercial Interior Lighting",
     seoTitle: "Commercial Interior Lighting in Connecticut | Power Pros",
+    serviceType: "Commercial interior lighting installation and LED upgrades",
+    serviceCatalog: {
+      title: "Energy-Efficient Commercial LED Lighting",
+      items: [
+        "occupancy sensors",
+        "dimming controls",
+        "recessed lighting",
+        "high-bay fixtures",
+        "emergency lighting",
+        "exit signage",
+      ],
+    },
     description: "Professional commercial interior lighting installation and LED lighting upgrades for businesses throughout Connecticut. Get a quote.",
     keywords: [
       "Commercial interior lighting Connecticut",
@@ -186,6 +198,7 @@ export type CommercialService = (typeof commercialServices)[number];
 export type CommercialNewBuild = Extract<CommercialService, { slug: "new-build" }>;
 export type CommercialBucketTruck = Extract<CommercialService, { slug: "bucket-truck" }>;
 export type CommercialExteriorLighting = Extract<CommercialService, { slug: "exterior-lighting" }>;
+export type CommercialInteriorLighting = Extract<CommercialService, { slug: "interior-lighting" }>;
 
 export function commercialServicePath(slug: CommercialService["slug"]) {
   return `${commercialPath}/${slug}`;
