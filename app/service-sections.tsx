@@ -26,7 +26,7 @@ export function ServiceCopy({
   afterVideo,
 }: {
   children?: ReactNode;
-  video?: string;
+  video?: { src: string; title: string; tiktokUrl?: string };
   afterVideo?: ReactNode;
 }) {
   return (
@@ -39,14 +39,26 @@ export function ServiceCopy({
       )}
       <div>
         {video ? (
-          <iframe
-            className={styles.video}
-            title="Commercial New Build video"
-            src={video}
-            loading="lazy"
-            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-            allowFullScreen
-          />
+          <>
+            <iframe
+              className={video.tiktokUrl ? `${styles.video} ${styles.tiktokVideo}` : styles.video}
+              title={video.title}
+              src={video.src}
+              loading="lazy"
+              allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+              allowFullScreen
+            />
+            {video.tiktokUrl && (
+              <a
+                className={styles.tiktokLink}
+                href={video.tiktokUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Watch on TikTok
+              </a>
+            )}
+          </>
         ) : (
           <p>{serviceSourceCopy}</p>
         )}

@@ -27,7 +27,7 @@ export default function AboutPage() {
     <CommercialPage
       service={newBuild}
       heading={title}
-      body={<AboutCopy video={newBuild.video} />}
+      body={<AboutCopy />}
       schema={
         <StructuredData
           nodes={[
