@@ -80,7 +80,19 @@ export const commercialServices = [
   {
     slug: "bucket-truck",
     title: "Commercial Bucket Truck",
-    description: "Commercial bucket truck electrical services in Connecticut.",
+    seoTitle: "Bucket Truck Electrical Services in Connecticut | Commercial Electricians",
+    description: "Professional bucket truck electrical services in Connecticut for commercial lighting, parking lots, signage, repairs and upgrades.",
+    keywords: [
+      "Bucket truck electrical services Connecticut",
+      "Commercial bucket truck electricians",
+      "Parking lot lighting repair Connecticut",
+      "Commercial exterior lighting installation",
+      "Commercial LED lighting upgrades",
+      "Electrical sign repair and maintenance",
+      "Commercial outdoor electrical services",
+      "Aerial lift electrical services",
+      "Commercial security lighting installation",
+    ],
     serviceType: "Commercial bucket truck electrical services",
     serviceCatalog: {
       title: "Commercial Bucket Truck Electrical Services",
