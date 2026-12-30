@@ -17,6 +17,7 @@ import {
 import styles from "./commercial.module.css";
 import { ServiceCopy, ServiceGallery, ServiceHero } from "../service-sections";
 import { BucketTruckCopy } from "./bucket-truck-copy";
+import { ExteriorLightingCopy } from "./exterior-lighting-copy";
 import { ServiceUpgradesCopy } from "./service-upgrades-copy";
 import { SurveillanceCameraCopy } from "./surveillance-camera-copy";
 
@@ -126,6 +127,8 @@ export function CommercialPage({ service }: { service?: CommercialService }) {
               <BucketTruckCopy serviceCatalog={service.serviceCatalog} />
             ) : service?.slug === "surveillance-camera-installation" ? (
               <SurveillanceCameraCopy />
+            ) : service?.slug === "exterior-lighting" ? (
+              <ExteriorLightingCopy />
             ) : (
               <ServiceCopy
                 video={newBuild?.video}
