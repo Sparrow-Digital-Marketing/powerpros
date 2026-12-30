@@ -10,6 +10,7 @@ import serviceStyles from "../commercial-services/commercial.module.css";
 import { projects, projectTerms } from "./project-data";
 import { ProjectPhotos } from "./project-gallery";
 import { ResidentialNewBuildCopy } from "./residential-new-build-copy";
+import { ResidentialServiceUpgradesCopy } from "./residential-service-upgrades-copy";
 import { linkedPages, samplePost, type SourcePage } from "./routes";
 import styles from "./source-pages.module.css";
 
@@ -101,6 +102,8 @@ function ResidentialContent({ page }: { page: Extract<SourcePage, { kind: "resid
       <ServiceHero title={page.title} image={page.image} />
       {page.path === "/residential-services/new-build" ? (
         <ResidentialNewBuildCopy services={page.serviceCatalog.items} />
+      ) : page.path === "/residential-services/service-upgrades" ? (
+        <ResidentialServiceUpgradesCopy />
       ) : (
         <ServiceCopy />
       )}
