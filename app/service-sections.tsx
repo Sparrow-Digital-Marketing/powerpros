@@ -22,10 +22,12 @@ export function ServiceHero({
 export function ServiceCopy({ video }: { video?: string }) {
   return (
     <div className={styles.copy}>
-      <div><p>{serviceSourceCopy}</p></div>
       <div>
         <p>{serviceSourceCopy}</p>
-        {video && (
+        {video && <p>{serviceSourceCopy}</p>}
+      </div>
+      <div>
+        {video ? (
           <iframe
             className={styles.video}
             title="Commercial New Build video"
@@ -34,6 +36,8 @@ export function ServiceCopy({ video }: { video?: string }) {
             allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
             allowFullScreen
           />
+        ) : (
+          <p>{serviceSourceCopy}</p>
         )}
       </div>
     </div>
