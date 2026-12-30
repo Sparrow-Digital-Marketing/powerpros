@@ -6,6 +6,7 @@ import { publishedPages } from "./source-pages/routes";
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "/",
+    "/about",
     commercialPath,
     ...commercialServices.map(({ slug }) => commercialServicePath(slug)),
     ...publishedPages.map(({ path }) => path),

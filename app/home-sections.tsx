@@ -26,7 +26,7 @@ export function Header({ contactHref = "#quote" }: { contactHref?: string } = {}
                       <nav className="et-menu-nav" aria-label="Main navigation">
                         <ul id="menu-header-menu" className="et-menu nav">
                           <li className="et_pb_menu_page_id-39 menu-item menu-item-type-custom menu-item-object-custom menu-item-39">
-                            <a href="#">{"About"}</a>
+                            <Link href="/about">{"About"}</Link>
                           </li>
                           <li className="et_pb_menu_page_id-153 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-315">
                             <Link href="/commercial-services">{"Commercial Services"}</Link>
@@ -111,7 +111,7 @@ export function Header({ contactHref = "#quote" }: { contactHref?: string } = {}
                         <button type="button" className="mobile_menu_bar" aria-label="Toggle navigation" aria-controls="mobile-menu-1" aria-expanded="false"></button>
                         <ul className="et_mobile_menu" id="mobile-menu-1">
                           <li className="et_pb_menu_page_id-39 menu-item menu-item-type-custom menu-item-object-custom menu-item-39">
-                            <a href="#">{"About"}</a>
+                            <Link href="/about">{"About"}</Link>
                           </li>
                           <li className="et_pb_menu_page_id-153 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-315">
                             <Link href="/commercial-services">{"Commercial Services"}</Link>
@@ -221,7 +221,7 @@ export function Header({ contactHref = "#quote" }: { contactHref?: string } = {}
                       <nav className="et-menu-nav" aria-label="Main navigation">
                         <ul id="menu-header-menu-1" className="et-menu nav">
                           <li className="et_pb_menu_page_id-39 menu-item menu-item-type-custom menu-item-object-custom menu-item-39">
-                            <a href="#">{"About"}</a>
+                            <Link href="/about">{"About"}</Link>
                           </li>
                           <li className="et_pb_menu_page_id-153 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-315">
                             <Link href="/commercial-services">{"Commercial Services"}</Link>
@@ -306,7 +306,7 @@ export function Header({ contactHref = "#quote" }: { contactHref?: string } = {}
                         <button type="button" className="mobile_menu_bar" aria-label="Toggle navigation" aria-controls="mobile-menu-2" aria-expanded="false"></button>
                         <ul className="et_mobile_menu" id="mobile-menu-2">
                           <li className="et_pb_menu_page_id-39 menu-item menu-item-type-custom menu-item-object-custom menu-item-39">
-                            <a href="#">{"About"}</a>
+                            <Link href="/about">{"About"}</Link>
                           </li>
                           <li className="et_pb_menu_page_id-153 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-315">
                             <Link href="/commercial-services">{"Commercial Services"}</Link>
@@ -925,7 +925,7 @@ export function Footer() {
                     <li>
                       <Link href="/">{"Home"}</Link>
                     </li>
-                    <li>{"About"}</li>
+                    <li><Link href="/about">{"About"}</Link></li>
                     <li>
                       <Link href="/commercial-services">{"Commercial Services"}</Link>
                     </li>
