@@ -115,6 +115,22 @@ export const residentialPages = [
     path: "/residential-services/interior-lighting",
     title: "Residential Interior Lighting",
     seoTitle: "Residential Interior Lighting Installation CT | Power Pros",
+    serviceType: "Residential interior lighting installation and upgrades",
+    serviceCatalog: {
+      title: "Professional Interior Lighting Installation",
+      items: [
+        "Recessed lighting installation",
+        "LED lighting upgrades and conversions",
+        "Kitchen and under-cabinet lighting",
+        "Bathroom and vanity lighting",
+        "Pendant lighting and chandeliers",
+        "Accent and architectural lighting",
+        "Basement and garage lighting",
+        "Smart lighting systems and dimmer controls",
+        "Ceiling fan and light fixture installation",
+        "Stairway and hallway lighting",
+      ],
+    },
     description: "Professional residential interior lighting installation in Connecticut. LED upgrades, recessed lighting and custom home lighting solutions.",
     keywords: [
       "Residential interior lighting Connecticut",

@@ -1,6 +1,10 @@
 import styles from "../commercial-services/commercial.module.css";
 
-export function ResidentialInteriorLightingCopy() {
+export function ResidentialInteriorLightingCopy({
+  serviceCatalog,
+}: {
+  serviceCatalog: { title: string; items: readonly string[] };
+}) {
   return (
     <div className={styles.copy}>
       <div className={styles.serviceBodyCopy}>
@@ -12,21 +16,12 @@ export function ResidentialInteriorLightingCopy() {
           From contemporary homes in Cheshire, Wallingford and Southington to traditional residences in Middletown, Farmington, West Hartford, New Haven and surrounding Connecticut communities, our electrical professionals provide lighting solutions tailored to your home&apos;s architecture, interior design and everyday needs.
         </p>
 
-        <h2>Professional Interior Lighting Installation</h2>
+        <h2>{serviceCatalog.title}</h2>
         <p>
           Whether you are remodeling your kitchen, renovating your bathroom, finishing a basement or building a new home, Power Pros offers comprehensive residential lighting services, including:
         </p>
         <ul>
-          <li>Recessed lighting installation</li>
-          <li>LED lighting upgrades and conversions</li>
-          <li>Kitchen and under-cabinet lighting</li>
-          <li>Bathroom and vanity lighting</li>
-          <li>Pendant lighting and chandeliers</li>
-          <li>Accent and architectural lighting</li>
-          <li>Basement and garage lighting</li>
-          <li>Smart lighting systems and dimmer controls</li>
-          <li>Ceiling fan and light fixture installation</li>
-          <li>Stairway and hallway lighting</li>
+          {serviceCatalog.items.map((item) => <li key={item}>{item}</li>)}
         </ul>
         <p>
           Our team can also coordinate lighting installations with residential new construction electrical services, ensuring your electrical infrastructure accommodates your lighting requirements.
