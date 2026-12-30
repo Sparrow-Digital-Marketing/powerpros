@@ -12,6 +12,23 @@ export const commercialServices = [
     title: "Commercial New Build",
     seoTitle: "Commercial New Construction Electricians in Connecticut",
     description: "Professional commercial electricians in Connecticut providing electrical installations for new construction, offices and industrial facilities.",
+    serviceType: "Commercial electrical services for new construction",
+    installationServices: {
+      title: "Comprehensive Electrical Installation Services",
+      items: [
+        "Electrical system planning and installation",
+        "Electrical service entrances and power distribution",
+        "Electrical panels, switchgear, and transformers",
+        "Commercial interior and exterior lighting",
+        "Energy-efficient LED lighting systems",
+        "Emergency lighting and exit signage",
+        "Electrical wiring, conduit, and receptacles",
+        "Equipment and machinery electrical connections",
+        "Backup power and generator installations",
+        "Electrical grounding and surge protection",
+        "Electrical system testing and commissioning",
+      ],
+    },
     keywords: [
       "Commercial electrical contractors Connecticut",
       "New construction electrical services",
@@ -66,6 +83,7 @@ export const commercialServices = [
 ] as const;
 
 export type CommercialService = (typeof commercialServices)[number];
+export type CommercialNewBuild = Extract<CommercialService, { slug: "new-build" }>;
 
 export function commercialServicePath(slug: CommercialService["slug"]) {
   return `${commercialPath}/${slug}`;

@@ -11,6 +11,7 @@ import {
   commercialServicePath,
   commercialServices,
   serviceHeroImage,
+  type CommercialNewBuild,
   type CommercialService,
 } from "./content";
 import styles from "./commercial.module.css";
@@ -58,6 +59,17 @@ function CommercialSchema({ service }: { service?: CommercialService }) {
     url,
     provider: { "@id": electricianId, "@type": "Electrician", name: business.name, url: business.url },
     areaServed: { "@type": "State", name: "Connecticut" },
+    ...(service.slug === "new-build" && {
+      serviceType: service.serviceType,
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: service.installationServices.title,
+        itemListElement: service.installationServices.items.map((name) => ({
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name },
+        })),
+      },
+    }),
   } : {
     "@type": "ItemList",
     "@id": url + "#services",
@@ -106,7 +118,7 @@ export function CommercialPage({ service }: { service?: CommercialService }) {
               video={newBuild?.video}
               afterVideo={newBuild && <NewBuildVideoCopy />}
             >
-              {newBuild && <NewBuildCopy />}
+              {newBuild && <NewBuildCopy installationServices={newBuild.installationServices} />}
             </ServiceCopy>
             {service && <ServiceGallery label="Commercial electrical project photo carousel" />}
             <div className="et-l et-l--post"><QuoteForm /></div>
@@ -119,30 +131,24 @@ export function CommercialPage({ service }: { service?: CommercialService }) {
   );
 }
 
-function NewBuildCopy() {
+function NewBuildCopy({
+  installationServices,
+}: {
+  installationServices: CommercialNewBuild["installationServices"];
+}) {
   return (
     <div className={styles.newBuildCopy}>
       <h2>Commercial Electrical Services for New Construction in Connecticut</h2>
       <p>
         Building a new commercial facility requires a dependable electrical infrastructure designed to support operational efficiency, safety, productivity, and future growth. Our professional commercial electricians provide comprehensive electrical services for new construction projects throughout Connecticut. From initial planning and electrical system design to final installation and testing, we work closely with general contractors, architects, engineers, developers, and property owners to help keep projects on schedule and within budget.
       </p>
-      <h3>Comprehensive Electrical Installation Services</h3>
+      <h3>{installationServices.title}</h3>
       <p>
         Every commercial new build presents unique electrical requirements. Whether constructing an office building, manufacturing facility, retail center, warehouse, healthcare facility, or educational institution, we provide electrical solutions tailored to your building&apos;s specific operational demands.
       </p>
       <p>Our commercial new construction electrical services include:</p>
       <ul>
-        <li>Electrical system planning and installation</li>
-        <li>Electrical service entrances and power distribution</li>
-        <li>Electrical panels, switchgear, and transformers</li>
-        <li>Commercial interior and exterior lighting</li>
-        <li>Energy-efficient LED lighting systems</li>
-        <li>Emergency lighting and exit signage</li>
-        <li>Electrical wiring, conduit, and receptacles</li>
-        <li>Equipment and machinery electrical connections</li>
-        <li>Backup power and generator installations</li>
-        <li>Electrical grounding and surge protection</li>
-        <li>Electrical system testing and commissioning</li>
+        {installationServices.items.map((item) => <li key={item}>{item}</li>)}
       </ul>
     </div>
   );
