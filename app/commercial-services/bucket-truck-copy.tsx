@@ -50,7 +50,7 @@ export function BucketTruckCopy() {
         <p>
           For more on working safely at elevated locations, see the{" "}
           <a
-            href="https://www.osha.gov/etools/scaffolding/aerial-lifts/?utm_source=chatgpt.com"
+            href="https://www.osha.gov/etools/scaffolding/aerial-lifts/"
             target="_blank"
             rel="noopener noreferrer"
           >
