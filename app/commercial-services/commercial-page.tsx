@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { business } from "../business";
@@ -110,12 +111,18 @@ function CommercialCards() {
   );
 }
 
-export function CommercialPage({ service }: { service?: CommercialService }) {
+export function CommercialPage({
+  service,
+  schema = <CommercialSchema service={service} />,
+}: {
+  service?: CommercialService;
+  schema?: ReactNode;
+}) {
   const { title, image } = pageDetails(service);
   const newBuild = service?.slug === "new-build" ? service : undefined;
   return (
     <div id="page-container">
-      <CommercialSchema service={service} />
+      {schema}
       <div id="et-boc" className="et-boc">
         <Header />
         <div id="et-main-area">
