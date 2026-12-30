@@ -1,15 +1,17 @@
 import { projectSections, projects, projectTerms } from "./project-data";
 import { residentialPages } from "./residential-data";
 
-const residentialRoutes = residentialPages.map((page) => ({
-  ...page,
-  kind: "residential" as const,
-  description: "description" in page
-    ? page.description
-    : page.path === "/residential-services"
-      ? "Explore residential electrical services from Power Pros in Connecticut."
-      : `${page.title} electrical services from Power Pros in Connecticut.`,
-}));
+const residentialRoutes = residentialPages.map((page) => {
+  const defaultDescription = page.path === "/residential-services"
+    ? "Explore residential electrical services from Power Pros in Connecticut."
+    : `${page.title} electrical services from Power Pros in Connecticut.`;
+
+  return {
+    ...page,
+    kind: "residential" as const,
+    description: "description" in page ? page.description : defaultDescription,
+  };
+});
 
 const projectOverview = {
   title: "Projects",
