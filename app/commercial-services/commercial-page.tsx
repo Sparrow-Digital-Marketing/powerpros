@@ -99,7 +99,10 @@ export function CommercialPage({ service }: { service?: CommercialService }) {
           <main id="main-content" className={styles.page}>
             <ServiceHero title={title} image={image} titleBand={!service} />
             {!service && <CommercialCards />}
-            <ServiceCopy video={newBuild?.video}>
+            <ServiceCopy
+              video={newBuild?.video}
+              afterVideo={newBuild && <NewBuildVideoCopy />}
+            >
               {newBuild && <NewBuildCopy />}
             </ServiceCopy>
             {service && <ServiceGallery label="Commercial electrical project photo carousel" />}
@@ -138,6 +141,30 @@ function NewBuildCopy() {
         <li>Electrical grounding and surge protection</li>
         <li>Electrical system testing and commissioning</li>
       </ul>
+    </div>
+  );
+}
+
+function NewBuildVideoCopy() {
+  return (
+    <div className={styles.newBuildCopy}>
+      <h2>Building for Safety, Efficiency, and Future Growth</h2>
+      <p>
+        A professionally installed electrical system is essential to the long-term performance of any commercial property. We prioritize workmanship, energy efficiency, accessibility, and compliance with applicable Connecticut building codes and National Electrical Code (NEC) requirements.
+      </p>
+      <p>
+        By coordinating with other construction trades, we help minimize scheduling conflicts, reduce unnecessary delays, and support a smoother construction process. We also consider future electrical demands, allowing businesses to accommodate expanding operations, emerging technologies, and additional equipment.
+      </p>
+      <h2>Your Connecticut Commercial Electrical Contractor</h2>
+      <p>
+        Serving commercial construction projects throughout Connecticut, including Hartford, New Haven, Bridgeport, Stamford, Waterbury, Danbury, Norwalk, and surrounding communities, we understand the importance of reliable communication, professional project management, and dependable electrical installations.
+      </p>
+      <p>
+        From small commercial developments to large-scale industrial construction, our goal is to deliver safe, efficient, and reliable electrical systems built to support your business for years to come.
+      </p>
+      <p>
+        Contact us today to discuss your upcoming commercial construction project, electrical requirements, project specifications, and scheduling needs.
+      </p>
     </div>
   );
 }

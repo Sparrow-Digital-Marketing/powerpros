@@ -20,7 +20,15 @@ export function ServiceHero({
   );
 }
 
-export function ServiceCopy({ children, video }: { children?: ReactNode; video?: string }) {
+export function ServiceCopy({
+  children,
+  video,
+  afterVideo,
+}: {
+  children?: ReactNode;
+  video?: string;
+  afterVideo?: ReactNode;
+}) {
   return (
     <div className={styles.copy}>
       {children ?? (
@@ -42,6 +50,7 @@ export function ServiceCopy({ children, video }: { children?: ReactNode; video?:
         ) : (
           <p>{serviceSourceCopy}</p>
         )}
+        {afterVideo}
       </div>
     </div>
   );
