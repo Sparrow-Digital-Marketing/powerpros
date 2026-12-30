@@ -1,4 +1,5 @@
 import Image from "next/image";
+import type { ReactNode } from "react";
 import { serviceGallery, serviceSourceCopy } from "./service-content";
 import styles from "./commercial-services/commercial.module.css";
 
@@ -19,13 +20,15 @@ export function ServiceHero({
   );
 }
 
-export function ServiceCopy({ video }: { video?: string }) {
+export function ServiceCopy({ children, video }: { children?: ReactNode; video?: string }) {
   return (
     <div className={styles.copy}>
-      <div>
-        <p>{serviceSourceCopy}</p>
-        {video && <p>{serviceSourceCopy}</p>}
-      </div>
+      {children ?? (
+        <div>
+          <p>{serviceSourceCopy}</p>
+          {video && <p>{serviceSourceCopy}</p>}
+        </div>
+      )}
       <div>
         {video ? (
           <iframe
