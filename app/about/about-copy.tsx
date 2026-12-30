@@ -3,7 +3,12 @@ import { business } from "../business";
 import styles from "../commercial-services/commercial.module.css";
 import { ServiceCopy } from "../service-sections";
 
-export function AboutCopy({ video }: { video: string }) {
+const video = {
+  src: "https://www.youtube.com/embed/O7d7t9BJfq4?si=Me859vuXg8-qGMv9",
+  title: "Commercial New Build video",
+};
+
+export function AboutCopy() {
   return (
     <ServiceCopy video={video} afterVideo={<AboutVideoCopy />}>
       <div className={styles.serviceBodyCopy}>
