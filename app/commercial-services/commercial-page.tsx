@@ -113,9 +113,13 @@ function CommercialCards() {
 
 export function CommercialPage({
   service,
+  heading,
+  body,
   schema = <CommercialSchema service={service} />,
 }: {
   service?: CommercialService;
+  heading?: string;
+  body?: ReactNode;
   schema?: ReactNode;
 }) {
   const { title, image } = pageDetails(service);
@@ -127,9 +131,9 @@ export function CommercialPage({
         <Header />
         <div id="et-main-area">
           <main id="main-content" className={styles.page}>
-            <ServiceHero title={title} image={image} titleBand={!service} />
+            <ServiceHero title={heading ?? title} image={image} titleBand={!service} />
             {!service && <CommercialCards />}
-            {service?.slug === "service-upgrades" ? (
+            {body ?? (service?.slug === "service-upgrades" ? (
               <ServiceUpgradesCopy serviceCatalog={service.serviceCatalog} />
             ) : service?.slug === "bucket-truck" ? (
               <BucketTruckCopy serviceCatalog={service.serviceCatalog} />
@@ -146,7 +150,7 @@ export function CommercialPage({
               >
                 {newBuild && <NewBuildCopy installationServices={newBuild.serviceCatalog} />}
               </ServiceCopy>
-            )}
+            ))}
             {service && <ServiceGallery label="Commercial electrical project photo carousel" />}
             <div className="et-l et-l--post"><QuoteForm /></div>
           </main>
