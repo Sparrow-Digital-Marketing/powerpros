@@ -1,6 +1,12 @@
 import styles from "./commercial.module.css";
 
-export function ServiceUpgradesCopy() {
+const formatServices = new Intl.ListFormat("en-US", { style: "long", type: "conjunction" });
+
+export function ServiceUpgradesCopy({
+  serviceCatalog,
+}: {
+  serviceCatalog: { title: string; items: readonly string[] };
+}) {
   return (
     <div className={styles.copy}>
       <div className={styles.serviceBodyCopy}>
@@ -35,9 +41,9 @@ export function ServiceUpgradesCopy() {
         </p>
       </div>
       <div className={styles.serviceBodyCopy}>
-        <h2>Safe, Reliable Commercial Electrical Service Upgrades</h2>
+        <h2>{serviceCatalog.title}</h2>
         <p>
-          Our commercial electricians evaluate existing electrical panels, calculate electrical loads, identify potential safety concerns, and recommend appropriate service upgrades. Services include commercial breaker panel replacements, electrical subpanel installations, three-phase power distribution, circuit breaker upgrades, and electrical service capacity expansion.
+          Our commercial electricians evaluate existing electrical panels, calculate electrical loads, identify potential safety concerns, and recommend appropriate service upgrades. Services include {formatServices.format(serviceCatalog.items)}.
         </p>
         <p>
           We prioritize compliance with applicable Connecticut electrical codes and National Electrical Code (NEC) requirements while coordinating installations to minimize business interruptions.

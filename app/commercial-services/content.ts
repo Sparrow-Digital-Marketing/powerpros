@@ -13,7 +13,7 @@ export const commercialServices = [
     seoTitle: "Commercial New Construction Electricians in Connecticut",
     description: "Professional commercial electricians in Connecticut providing electrical installations for new construction, offices and industrial facilities.",
     serviceType: "Commercial electrical services for new construction",
-    installationServices: {
+    serviceCatalog: {
       title: "Comprehensive Electrical Installation Services",
       items: [
         "Electrical system planning and installation",
@@ -48,7 +48,32 @@ export const commercialServices = [
   {
     slug: "service-upgrades",
     title: "Commercial Service Upgrades",
-    description: "Commercial electrical service upgrades for Connecticut businesses.",
+    seoTitle: "Commercial Electrical Panel & Service Upgrades | Connecticut",
+    description: "Professional commercial electrical panel upgrades in Connecticut. Improve electrical capacity, safety and reliability for your business.",
+    serviceType: "Commercial electrical panel and service upgrades",
+    serviceCatalog: {
+      title: "Safe, Reliable Commercial Electrical Service Upgrades",
+      items: [
+        "commercial breaker panel replacements",
+        "electrical subpanel installations",
+        "three-phase power distribution",
+        "circuit breaker upgrades",
+        "electrical service capacity expansion",
+      ],
+    },
+    keywords: [
+      "Commercial electrical service upgrades Connecticut",
+      "Commercial electrical panel upgrades CT",
+      "Commercial electrical contractors Connecticut",
+      "Commercial electrical panel replacement",
+      "Commercial breaker box upgrades",
+      "Electrical service capacity upgrades",
+      "Three-phase electrical service",
+      "Commercial power distribution systems",
+      "Commercial electrical infrastructure",
+      "Electrical load assessments",
+      "Commercial circuit breaker replacement",
+    ],
     cardLines: ["Commercial Service Upgrades"],
     icon: "icon_02_renovations.png",
   },

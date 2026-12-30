@@ -60,12 +60,12 @@ function CommercialSchema({ service }: { service?: CommercialService }) {
     url,
     provider: { "@id": electricianId, "@type": "Electrician", name: business.name, url: business.url },
     areaServed: { "@type": "State", name: "Connecticut" },
-    ...(service.slug === "new-build" && {
+    ...("serviceCatalog" in service && {
       serviceType: service.serviceType,
       hasOfferCatalog: {
         "@type": "OfferCatalog",
-        name: service.installationServices.title,
-        itemListElement: service.installationServices.items.map((name) => ({
+        name: service.serviceCatalog.title,
+        itemListElement: service.serviceCatalog.items.map((name) => ({
           "@type": "Offer",
           itemOffered: { "@type": "Service", name },
         })),
@@ -116,13 +116,13 @@ export function CommercialPage({ service }: { service?: CommercialService }) {
             <ServiceHero title={title} image={image} titleBand={!service} />
             {!service && <CommercialCards />}
             {service?.slug === "service-upgrades" ? (
-              <ServiceUpgradesCopy />
+              <ServiceUpgradesCopy serviceCatalog={service.serviceCatalog} />
             ) : (
               <ServiceCopy
                 video={newBuild?.video}
                 afterVideo={newBuild && <NewBuildVideoCopy />}
               >
-                {newBuild && <NewBuildCopy installationServices={newBuild.installationServices} />}
+                {newBuild && <NewBuildCopy installationServices={newBuild.serviceCatalog} />}
               </ServiceCopy>
             )}
             {service && <ServiceGallery label="Commercial electrical project photo carousel" />}
@@ -139,7 +139,7 @@ export function CommercialPage({ service }: { service?: CommercialService }) {
 function NewBuildCopy({
   installationServices,
 }: {
-  installationServices: CommercialNewBuild["installationServices"];
+  installationServices: CommercialNewBuild["serviceCatalog"];
 }) {
   return (
     <div className={styles.serviceBodyCopy}>
