@@ -181,13 +181,6 @@ function NewBuildCopy({
       <ul>
         {installationServices.items.map((item) => <li key={item}>{item}</li>)}
       </ul>
-    </div>
-  );
-}
-
-function NewBuildVideoCopy() {
-  return (
-    <div className={styles.serviceBodyCopy}>
       <h2>Building for Safety, Efficiency, and Future Growth</h2>
       <p>
         A professionally installed electrical system is essential to the long-term performance of any commercial property. We prioritize workmanship, energy efficiency, accessibility, and compliance with applicable Connecticut building codes and National Electrical Code (NEC) requirements.
@@ -195,6 +188,13 @@ function NewBuildVideoCopy() {
       <p>
         By coordinating with other construction trades, we help minimize scheduling conflicts, reduce unnecessary delays, and support a smoother construction process. We also consider future electrical demands, allowing businesses to accommodate expanding operations, emerging technologies, and additional equipment.
       </p>
+    </div>
+  );
+}
+
+function NewBuildVideoCopy() {
+  return (
+    <div className={styles.serviceBodyCopy}>
       <h2>Your Connecticut Commercial Electrical Contractor</h2>
       <p>
         Serving commercial construction projects throughout Connecticut, including Hartford, New Haven, Bridgeport, Stamford, Waterbury, Danbury, Norwalk, and surrounding communities, we understand the importance of reliable communication, professional project management, and dependable electrical installations.
