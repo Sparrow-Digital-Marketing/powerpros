@@ -19,7 +19,12 @@ export function SurveillanceCameraCopy() {
         </p>
         <ul>
           <li><strong>Healthcare Facilities:</strong> Enhance security throughout public entrances, reception areas, parking lots, and appropriate common areas.</li>
-          <li><strong>Health and Fitness Centers:</strong> Monitor entrances, exercise areas, and public spaces while respecting member privacy.</li>
+          <li>
+            <a href="/projects/health-fitness" target="_blank" rel="noopener noreferrer">
+              <strong>Health and Fitness Centers:</strong>
+            </a>{" "}
+            Monitor entrances, exercise areas, and public spaces while respecting member privacy.
+          </li>
           <li><strong>Restaurants:</strong> Improve visibility around entrances, dining areas, delivery locations, and cash registers.</li>
           <li><strong>Retail Locations:</strong> Help deter shoplifting, reduce inventory losses, and document security incidents.</li>
           <li><strong>Business Offices:</strong> Monitor building entrances, reception areas, parking facilities, and authorized common areas.</li>
