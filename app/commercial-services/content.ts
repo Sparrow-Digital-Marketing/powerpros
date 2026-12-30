@@ -114,6 +114,8 @@ export const commercialServices = [
     slug: "surveillance-camera-installation",
     title: "Commercial Surveillance Camera Installation",
     seoTitle: "Commercial Security Camera Installation CT | Power Pros",
+    serviceType: "Commercial security camera installation",
+    audienceType: "Business owners and facility managers",
     description: "Professional commercial security camera installation in Connecticut. Protect your business with Power Pros commercial electricians.",
     keywords: [
       "Commercial security camera installation Connecticut",

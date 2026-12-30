@@ -62,8 +62,11 @@ function CommercialSchema({ service }: { service?: CommercialService }) {
     url,
     provider: { "@id": electricianId, "@type": "Electrician", name: business.name, url: business.url },
     areaServed: { "@type": "State", name: "Connecticut" },
+    ...("serviceType" in service && { serviceType: service.serviceType }),
+    ...("audienceType" in service && {
+      audience: { "@type": "BusinessAudience", audienceType: service.audienceType },
+    }),
     ...("serviceCatalog" in service && {
-      serviceType: service.serviceType,
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: service.serviceCatalog.title,
