@@ -48,6 +48,17 @@ function PageSchema({ page }: { page: SourcePage }) {
       "@type": "Service", "@id": url + "#service", name: page.title, url,
       description: page.description, provider: organization,
       areaServed: { "@type": "State", name: "Connecticut" },
+      ...("serviceCatalog" in page && {
+        serviceType: page.serviceType,
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: page.serviceCatalog.title,
+          itemListElement: page.serviceCatalog.items.map((name) => ({
+            "@type": "Offer",
+            itemOffered: { "@type": "Service", name },
+          })),
+        },
+      }),
     };
   } else if (page.kind === "project") {
     subject = {
@@ -88,7 +99,11 @@ function ResidentialContent({ page }: { page: Extract<SourcePage, { kind: "resid
   return (
     <>
       <ServiceHero title={page.title} image={page.image} />
-      {page.path === "/residential-services/new-build" ? <ResidentialNewBuildCopy /> : <ServiceCopy />}
+      {page.path === "/residential-services/new-build" ? (
+        <ResidentialNewBuildCopy services={page.serviceCatalog.items} />
+      ) : (
+        <ServiceCopy />
+      )}
       <ServiceGallery label="Residential electrical project photo carousel" />
       <div className="et-l et-l--post"><QuoteForm /></div>
     </>

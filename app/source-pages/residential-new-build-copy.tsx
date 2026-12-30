@@ -1,21 +1,12 @@
 import styles from "../commercial-services/commercial.module.css";
 
-export function ResidentialNewBuildCopy() {
+export function ResidentialNewBuildCopy({ services }: { services: readonly string[] }) {
   return (
     <div className={styles.copy}>
       <div className={styles.serviceBodyCopy}>
         <p>Our residential new construction electrical services include:</p>
         <ul>
-          <li>Complete residential electrical wiring</li>
-          <li>Electrical panel and service installations</li>
-          <li>Dedicated circuits for appliances and equipment</li>
-          <li>Electrical outlets, switches, and dimmers</li>
-          <li>Residential interior lighting</li>
-          <li>Residential exterior and landscape lighting</li>
-          <li>Electrical capacity planning for EV charging</li>
-          <li>Grounding and electrical safety systems</li>
-          <li>Energy-efficient LED lighting installations</li>
-          <li>Electrical system testing and inspection coordination</li>
+          {services.map((service) => <li key={service}>{service}</li>)}
         </ul>
         <p>
           Explore our residential new construction electrical projects for examples of professional electrical installations.

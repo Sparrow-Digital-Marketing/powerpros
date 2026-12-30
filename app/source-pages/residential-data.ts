@@ -8,6 +8,22 @@ export const residentialPages = [
     path: "/residential-services/new-build",
     title: "Residential New Build",
     seoTitle: "Residential New Construction Electrician CT | Power Pros",
+    serviceType: "Residential new construction electrical installation",
+    serviceCatalog: {
+      title: "Residential New Construction Electrical Services",
+      items: [
+        "Complete residential electrical wiring",
+        "Electrical panel and service installations",
+        "Dedicated circuits for appliances and equipment",
+        "Electrical outlets, switches, and dimmers",
+        "Residential interior lighting",
+        "Residential exterior and landscape lighting",
+        "Electrical capacity planning for EV charging",
+        "Grounding and electrical safety systems",
+        "Energy-efficient LED lighting installations",
+        "Electrical system testing and inspection coordination",
+      ],
+    },
     description: "Connecticut residential new construction electricians. Professional home wiring, electrical panels and lighting by Power Pros.",
     keywords: [
       "Residential new construction electrician Connecticut",
