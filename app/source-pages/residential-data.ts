@@ -114,6 +114,21 @@ export const residentialPages = [
   {
     path: "/residential-services/interior-lighting",
     title: "Residential Interior Lighting",
+    seoTitle: "Residential Interior Lighting Installation CT | Power Pros",
+    description: "Professional residential interior lighting installation in Connecticut. LED upgrades, recessed lighting and custom home lighting solutions.",
+    keywords: [
+      "Residential interior lighting Connecticut",
+      "Residential lighting installation CT",
+      "Interior lighting electrician Connecticut",
+      "Home lighting installation",
+      "Recessed lighting installation CT",
+      "Residential LED lighting upgrades",
+      "Kitchen lighting installation",
+      "Smart home lighting installation",
+      "Residential electrician Meriden CT",
+      "Energy-efficient home lighting",
+      "Custom interior lighting solutions",
+    ],
     image: "/media/service-header-commercial-surveillance-camera-installation.jpg",
   },
 ] as const;
