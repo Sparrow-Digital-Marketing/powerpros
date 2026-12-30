@@ -107,32 +107,32 @@
   padding-bottom: 0;
 }
 
-.newBuildCopy h2,
-.newBuildCopy h3 {
+.serviceBodyCopy h2,
+.serviceBodyCopy h3 {
   padding-bottom: 0.5em;
   color: #00151e;
   font-weight: 600;
   line-height: 1.25;
 }
 
-.newBuildCopy h2 {
+.serviceBodyCopy h2 {
   font-size: clamp(22px, 2.2vw, 32px);
 }
 
-.video + .newBuildCopy {
+.video + .serviceBodyCopy {
   margin-top: 24px;
 }
 
-.newBuildCopy p + h2,
-.newBuildCopy h3 {
+.serviceBodyCopy p + h2,
+.serviceBodyCopy h3 {
   margin-top: 0.5em;
 }
 
-.newBuildCopy h3 {
+.serviceBodyCopy h3 {
   font-size: clamp(18px, 1.65vw, 24px);
 }
 
-.newBuildCopy ul {
+.serviceBodyCopy ul {
   padding-inline-start: 1.4em;
   list-style: disc;
 }
