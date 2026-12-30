@@ -132,6 +132,11 @@
   font-size: clamp(18px, 1.65vw, 24px);
 }
 
+.serviceBodyCopy a {
+  color: #00151e;
+  text-decoration: underline;
+}
+
 .serviceBodyCopy ul {
   padding-inline-start: 1.4em;
   list-style: disc;

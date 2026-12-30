@@ -48,6 +48,16 @@ export function BucketTruckCopy() {
           Our approach emphasizes electrical safety, dependable workmanship, energy efficiency, and compliance with applicable electrical codes. Properly maintained commercial lighting can reduce energy expenses, improve visibility, and help prevent unexpected equipment failures.
         </p>
         <p>
+          For more on working safely at elevated locations, see the{" "}
+          <a
+            href="https://www.osha.gov/etools/scaffolding/aerial-lifts/?utm_source=chatgpt.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            OSHA Aerial Lift Safety Guidelines
+          </a>.
+        </p>
+        <p>
           Contact us today to discuss your commercial bucket truck electrical service needs and schedule an assessment of your Connecticut business property.
         </p>
       </div>
