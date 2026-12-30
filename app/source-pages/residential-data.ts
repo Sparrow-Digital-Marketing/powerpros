@@ -74,6 +74,22 @@ export const residentialPages = [
     path: "/residential-services/exterior-lighting",
     title: "Residential Exterior Lighting",
     seoTitle: "Residential Exterior Lighting in CT | Power Pros Electricians",
+    serviceType: "Residential exterior lighting installation",
+    serviceCatalog: {
+      title: "Residential Outdoor Lighting Installation Services",
+      items: [
+        "Landscape and garden lighting",
+        "Architectural and accent lighting",
+        "Driveway and walkway lighting",
+        "Outdoor security and motion-sensor lighting",
+        "Garage and entrance lighting",
+        "Patio, deck, and outdoor entertainment lighting",
+        "Energy-efficient LED lighting upgrades",
+        "Smart outdoor lighting controls",
+        "Floodlight installation and replacement",
+        "Dusk-to-dawn lighting systems",
+      ],
+    },
     description: "Professional residential exterior lighting in Connecticut. Power Pros installs LED, landscape, security and outdoor lighting systems.",
     keywords: [
       "Residential exterior lighting Connecticut",

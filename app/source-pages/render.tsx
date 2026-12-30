@@ -106,7 +106,7 @@ function ResidentialContent({ page }: { page: Extract<SourcePage, { kind: "resid
       ) : page.path === "/residential-services/service-upgrades" ? (
         <ResidentialServiceUpgradesCopy />
       ) : page.path === "/residential-services/exterior-lighting" ? (
-        <ResidentialExteriorLightingCopy />
+        <ResidentialExteriorLightingCopy serviceCatalog={page.serviceCatalog} />
       ) : (
         <ServiceCopy />
       )}

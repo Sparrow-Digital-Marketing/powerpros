@@ -1,6 +1,10 @@
 import styles from "../commercial-services/commercial.module.css";
 
-export function ResidentialExteriorLightingCopy() {
+export function ResidentialExteriorLightingCopy({
+  serviceCatalog,
+}: {
+  serviceCatalog: { title: string; items: readonly string[] };
+}) {
   return (
     <div className={styles.copy}>
       <div className={styles.serviceBodyCopy}>
@@ -12,22 +16,13 @@ export function ResidentialExteriorLightingCopy() {
           Based in Meriden, Connecticut, Power Pros provides residential electrical services for homeowners throughout central Connecticut and surrounding communities, including Cheshire, Wallingford, Southington, Middletown, Berlin, New Haven, Hartford, West Hartford, Farmington, Glastonbury, and Waterbury.
         </p>
 
-        <h2>Residential Outdoor Lighting Installation Services</h2>
+        <h2>{serviceCatalog.title}</h2>
         <p>
           Whether you are improving an existing property or planning the electrical system for a new residential construction project, our electricians can help develop an exterior lighting solution tailored to your property.
         </p>
         <p>Residential exterior lighting solutions include:</p>
         <ul>
-          <li>Landscape and garden lighting</li>
-          <li>Architectural and accent lighting</li>
-          <li>Driveway and walkway lighting</li>
-          <li>Outdoor security and motion-sensor lighting</li>
-          <li>Garage and entrance lighting</li>
-          <li>Patio, deck, and outdoor entertainment lighting</li>
-          <li>Energy-efficient LED lighting upgrades</li>
-          <li>Smart outdoor lighting controls</li>
-          <li>Floodlight installation and replacement</li>
-          <li>Dusk-to-dawn lighting systems</li>
+          {serviceCatalog.items.map((item) => <li key={item}>{item}</li>)}
         </ul>
         <p>Explore our residential electrical projects to learn more about our electrical installation capabilities.</p>
       </div>
