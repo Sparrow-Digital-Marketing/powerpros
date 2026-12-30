@@ -22,13 +22,14 @@ function pageUrl(path: string) {
 
 export function sourceMetadata(page: SourcePage): Metadata {
   const url = pageUrl(page.path);
-  const title = `${page.title} | Power Pros`;
+  const title = "seoTitle" in page ? page.seoTitle : `${page.title} | Power Pros`;
   const images = "image" in page && page.image ? [pageUrl(page.image)] : undefined;
   const isSample = page.kind === "sample" || page.kind === "sample-archive";
 
   return {
     title,
     description: page.description,
+    keywords: "keywords" in page ? [...page.keywords] : undefined,
     alternates: { canonical: url },
     openGraph: { title, description: page.description, url, images },
     robots: isSample ? { index: false, follow: true } : undefined,
