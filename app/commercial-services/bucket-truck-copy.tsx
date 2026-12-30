@@ -1,6 +1,11 @@
+import type { CommercialBucketTruck } from "./content";
 import styles from "./commercial.module.css";
 
-export function BucketTruckCopy() {
+export function BucketTruckCopy({
+  serviceCatalog,
+}: {
+  serviceCatalog: CommercialBucketTruck["serviceCatalog"];
+}) {
   return (
     <div className={styles.copy}>
       <div className={styles.serviceBodyCopy}>
@@ -12,17 +17,10 @@ export function BucketTruckCopy() {
           From parking lot lighting and illuminated business signage to building-mounted electrical fixtures, bucket trucks allow electricians to safely access equipment that would otherwise be difficult to reach using conventional methods.
         </p>
 
-        <h2>Commercial Bucket Truck Electrical Services</h2>
+        <h2>{serviceCatalog.title}</h2>
         <p>Our commercial electrical services support a wide range of exterior and elevated electrical applications, including:</p>
         <ul>
-          <li>Parking lot lighting installation and repair</li>
-          <li>Commercial LED lighting upgrades and retrofits</li>
-          <li>Exterior building and security lighting</li>
-          <li>Illuminated business signage and electrical connections</li>
-          <li>Pole-mounted lighting installation and maintenance</li>
-          <li>Elevated electrical wiring and troubleshooting</li>
-          <li>Outdoor lighting controls, timers, and photocells</li>
-          <li>Preventive electrical maintenance</li>
+          {serviceCatalog.items.map((item) => <li key={item}>{item}</li>)}
         </ul>
       </div>
       <div className={styles.serviceBodyCopy}>

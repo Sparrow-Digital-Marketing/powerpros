@@ -81,6 +81,20 @@ export const commercialServices = [
     slug: "bucket-truck",
     title: "Commercial Bucket Truck",
     description: "Commercial bucket truck electrical services in Connecticut.",
+    serviceType: "Commercial bucket truck electrical services",
+    serviceCatalog: {
+      title: "Commercial Bucket Truck Electrical Services",
+      items: [
+        "Parking lot lighting installation and repair",
+        "Commercial LED lighting upgrades and retrofits",
+        "Exterior building and security lighting",
+        "Illuminated business signage and electrical connections",
+        "Pole-mounted lighting installation and maintenance",
+        "Elevated electrical wiring and troubleshooting",
+        "Outdoor lighting controls, timers, and photocells",
+        "Preventive electrical maintenance",
+      ],
+    },
     cardLines: ["Commercial", "Bucket", "Truck"],
     icon: "icon_02_new-build-commercial.png",
   },
@@ -109,6 +123,7 @@ export const commercialServices = [
 
 export type CommercialService = (typeof commercialServices)[number];
 export type CommercialNewBuild = Extract<CommercialService, { slug: "new-build" }>;
+export type CommercialBucketTruck = Extract<CommercialService, { slug: "bucket-truck" }>;
 
 export function commercialServicePath(slug: CommercialService["slug"]) {
   return `${commercialPath}/${slug}`;
