@@ -128,7 +128,7 @@ export function CommercialPage({ service }: { service?: CommercialService }) {
             ) : service?.slug === "surveillance-camera-installation" ? (
               <SurveillanceCameraCopy />
             ) : service?.slug === "exterior-lighting" ? (
-              <ExteriorLightingCopy />
+              <ExteriorLightingCopy serviceCatalog={service.serviceCatalog} />
             ) : (
               <ServiceCopy
                 video={newBuild?.video}

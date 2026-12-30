@@ -1,6 +1,11 @@
+import type { CommercialExteriorLighting } from "./content";
 import styles from "./commercial.module.css";
 
-export function ExteriorLightingCopy() {
+export function ExteriorLightingCopy({
+  serviceCatalog,
+}: {
+  serviceCatalog: CommercialExteriorLighting["serviceCatalog"];
+}) {
   return (
     <div className={styles.copy}>
       <div className={styles.serviceBodyCopy}>
@@ -12,18 +17,10 @@ export function ExteriorLightingCopy() {
           Whether you are upgrading an existing lighting system or planning a commercial new construction project, our professional electricians provide lighting solutions designed to meet your property&apos;s operational, security, and energy efficiency requirements.
         </p>
 
-        <h2>Commercial Outdoor Lighting Installation and Upgrades</h2>
+        <h2>{serviceCatalog.title}</h2>
         <p>Our commercial exterior lighting services include:</p>
         <ul>
-          <li>Parking lot and parking garage lighting</li>
-          <li>Commercial LED lighting installation and retrofits</li>
-          <li>Building façade and architectural lighting</li>
-          <li>Exterior security lighting</li>
-          <li>Walkway and pedestrian lighting</li>
-          <li>Commercial signage illumination</li>
-          <li>Outdoor floodlights and wall-mounted fixtures</li>
-          <li>Motion sensors, timers, and automated lighting controls</li>
-          <li>Elevated lighting installation using our commercial bucket truck services</li>
+          {serviceCatalog.items.map((item) => <li key={item}>{item}</li>)}
         </ul>
         <p>
           According to the U.S. Department of Energy, energy-efficient exterior lighting and automated lighting controls can reduce electricity consumption, operating expenses, and maintenance requirements.
