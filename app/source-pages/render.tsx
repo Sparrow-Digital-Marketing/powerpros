@@ -9,6 +9,7 @@ import { electricianId, StructuredData, websiteId } from "../structured-data";
 import serviceStyles from "../commercial-services/commercial.module.css";
 import { projects, projectTerms } from "./project-data";
 import { ProjectPhotos } from "./project-gallery";
+import { ResidentialExteriorLightingCopy } from "./residential-exterior-lighting-copy";
 import { ResidentialNewBuildCopy } from "./residential-new-build-copy";
 import { ResidentialServiceUpgradesCopy } from "./residential-service-upgrades-copy";
 import { linkedPages, samplePost, type SourcePage } from "./routes";
@@ -104,6 +105,8 @@ function ResidentialContent({ page }: { page: Extract<SourcePage, { kind: "resid
         <ResidentialNewBuildCopy services={page.serviceCatalog.items} />
       ) : page.path === "/residential-services/service-upgrades" ? (
         <ResidentialServiceUpgradesCopy />
+      ) : page.path === "/residential-services/exterior-lighting" ? (
+        <ResidentialExteriorLightingCopy />
       ) : (
         <ServiceCopy />
       )}
