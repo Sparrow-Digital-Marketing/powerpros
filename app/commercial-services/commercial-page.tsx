@@ -16,6 +16,7 @@ import {
 } from "./content";
 import styles from "./commercial.module.css";
 import { ServiceCopy, ServiceGallery, ServiceHero } from "../service-sections";
+import { BucketTruckCopy } from "./bucket-truck-copy";
 import { ServiceUpgradesCopy } from "./service-upgrades-copy";
 
 function pageDetails(service?: CommercialService) {
@@ -117,6 +118,8 @@ export function CommercialPage({ service }: { service?: CommercialService }) {
             {!service && <CommercialCards />}
             {service?.slug === "service-upgrades" ? (
               <ServiceUpgradesCopy serviceCatalog={service.serviceCatalog} />
+            ) : service?.slug === "bucket-truck" ? (
+              <BucketTruckCopy />
             ) : (
               <ServiceCopy
                 video={newBuild?.video}
