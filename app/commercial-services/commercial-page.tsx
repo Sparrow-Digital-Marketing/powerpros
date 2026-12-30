@@ -26,11 +26,14 @@ function pageDetails(service?: CommercialService) {
 
 export function commercialMetadata(service?: CommercialService): Metadata {
   const { title, description, url, image } = pageDetails(service);
+  const seoTitle = service && "seoTitle" in service ? service.seoTitle : undefined;
+  const keywords = service && "keywords" in service ? [...service.keywords] : undefined;
   return {
-    title: `${title} | Power Pros`,
+    title: seoTitle ?? `${title} | Power Pros`,
     description,
+    keywords,
     alternates: { canonical: url },
-    openGraph: { title, description, url, images: [new URL(image, business.url).href] },
+    openGraph: { title: seoTitle ?? title, description, url, images: [new URL(image, business.url).href] },
   };
 }
 
