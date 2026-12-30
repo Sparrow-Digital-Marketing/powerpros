@@ -89,6 +89,7 @@ function CommercialCards() {
 
 export function CommercialPage({ service }: { service?: CommercialService }) {
   const { title, image } = pageDetails(service);
+  const newBuild = service?.slug === "new-build" ? service : undefined;
   return (
     <div id="page-container">
       <CommercialSchema service={service} />
@@ -98,7 +99,12 @@ export function CommercialPage({ service }: { service?: CommercialService }) {
           <main id="main-content" className={styles.page}>
             <ServiceHero title={title} image={image} titleBand={!service} />
             {!service && <CommercialCards />}
-            <ServiceCopy video={service && "video" in service ? service.video : undefined} />
+            <ServiceCopy
+              video={newBuild?.video}
+              afterVideo={newBuild && <NewBuildVideoCopy />}
+            >
+              {newBuild && <NewBuildCopy />}
+            </ServiceCopy>
             {service && <ServiceGallery label="Commercial electrical project photo carousel" />}
             <div className="et-l et-l--post"><QuoteForm /></div>
           </main>
@@ -106,6 +112,59 @@ export function CommercialPage({ service }: { service?: CommercialService }) {
         </div>
       </div>
       <HomeInteractions key={service?.slug ?? commercialPath} />
+    </div>
+  );
+}
+
+function NewBuildCopy() {
+  return (
+    <div className={styles.newBuildCopy}>
+      <h2>Commercial Electrical Services for New Construction in Connecticut</h2>
+      <p>
+        Building a new commercial facility requires a dependable electrical infrastructure designed to support operational efficiency, safety, productivity, and future growth. Our professional commercial electricians provide comprehensive electrical services for new construction projects throughout Connecticut. From initial planning and electrical system design to final installation and testing, we work closely with general contractors, architects, engineers, developers, and property owners to help keep projects on schedule and within budget.
+      </p>
+      <h3>Comprehensive Electrical Installation Services</h3>
+      <p>
+        Every commercial new build presents unique electrical requirements. Whether constructing an office building, manufacturing facility, retail center, warehouse, healthcare facility, or educational institution, we provide electrical solutions tailored to your building&apos;s specific operational demands.
+      </p>
+      <p>Our commercial new construction electrical services include:</p>
+      <ul>
+        <li>Electrical system planning and installation</li>
+        <li>Electrical service entrances and power distribution</li>
+        <li>Electrical panels, switchgear, and transformers</li>
+        <li>Commercial interior and exterior lighting</li>
+        <li>Energy-efficient LED lighting systems</li>
+        <li>Emergency lighting and exit signage</li>
+        <li>Electrical wiring, conduit, and receptacles</li>
+        <li>Equipment and machinery electrical connections</li>
+        <li>Backup power and generator installations</li>
+        <li>Electrical grounding and surge protection</li>
+        <li>Electrical system testing and commissioning</li>
+      </ul>
+    </div>
+  );
+}
+
+function NewBuildVideoCopy() {
+  return (
+    <div className={styles.newBuildCopy}>
+      <h2>Building for Safety, Efficiency, and Future Growth</h2>
+      <p>
+        A professionally installed electrical system is essential to the long-term performance of any commercial property. We prioritize workmanship, energy efficiency, accessibility, and compliance with applicable Connecticut building codes and National Electrical Code (NEC) requirements.
+      </p>
+      <p>
+        By coordinating with other construction trades, we help minimize scheduling conflicts, reduce unnecessary delays, and support a smoother construction process. We also consider future electrical demands, allowing businesses to accommodate expanding operations, emerging technologies, and additional equipment.
+      </p>
+      <h2>Your Connecticut Commercial Electrical Contractor</h2>
+      <p>
+        Serving commercial construction projects throughout Connecticut, including Hartford, New Haven, Bridgeport, Stamford, Waterbury, Danbury, Norwalk, and surrounding communities, we understand the importance of reliable communication, professional project management, and dependable electrical installations.
+      </p>
+      <p>
+        From small commercial developments to large-scale industrial construction, our goal is to deliver safe, efficient, and reliable electrical systems built to support your business for years to come.
+      </p>
+      <p>
+        Contact us today to discuss your upcoming commercial construction project, electrical requirements, project specifications, and scheduling needs.
+      </p>
     </div>
   );
 }
