@@ -29,25 +29,25 @@ export function Header() {
                             <a href="#">{"About"}</a>
                           </li>
                           <li className="et_pb_menu_page_id-153 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-315">
-                            <a href="https://powerproselstg.wpenginepowered.com/commercial-services/" target="_blank" rel="noopener noreferrer">{"Commercial Services"}</a>
+                            <Link href="/commercial-services">{"Commercial Services"}</Link>
                             <ul className="sub-menu">
                               <li className="et_pb_menu_page_id-244 menu-item menu-item-type-post_type menu-item-object-page menu-item-316">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/new-build/" target="_blank" rel="noopener noreferrer">{"New Build"}</a>
+                                <Link href="/commercial-services/new-build">{"New Build"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-322 menu-item menu-item-type-post_type menu-item-object-page menu-item-345">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/service-upgrades/" target="_blank" rel="noopener noreferrer">{"Service Upgrades"}</a>
+                                <Link href="/commercial-services/service-upgrades">{"Service Upgrades"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-326 menu-item menu-item-type-post_type menu-item-object-page menu-item-344">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/bucket-truck/" target="_blank" rel="noopener noreferrer">{"Bucket Truck"}</a>
+                                <Link href="/commercial-services/bucket-truck">{"Bucket Truck"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-329 menu-item menu-item-type-post_type menu-item-object-page menu-item-343">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/surveillance-camera-installation/" target="_blank" rel="noopener noreferrer">{"Surveillance Camera Installation"}</a>
+                                <Link href="/commercial-services/surveillance-camera-installation">{"Surveillance Camera Installation"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-334 menu-item menu-item-type-post_type menu-item-object-page menu-item-342">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/exterior-lighting/" target="_blank" rel="noopener noreferrer">{"Exterior Lighting"}</a>
+                                <Link href="/commercial-services/exterior-lighting">{"Exterior Lighting"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-337 menu-item menu-item-type-post_type menu-item-object-page menu-item-341">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/interior-lighting/" target="_blank" rel="noopener noreferrer">{"Interior Lighting"}</a>
+                                <Link href="/commercial-services/interior-lighting">{"Interior Lighting"}</Link>
                               </li>
                             </ul>
                           </li>
@@ -117,25 +117,25 @@ export function Header() {
                             <a href="#">{"About"}</a>
                           </li>
                           <li className="et_pb_menu_page_id-153 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-315">
-                            <a href="https://powerproselstg.wpenginepowered.com/commercial-services/" rel="noopener noreferrer" target="_blank">{"Commercial Services"}</a>
+                            <Link href="/commercial-services">{"Commercial Services"}</Link>
                             <ul className="sub-menu">
                               <li className="et_pb_menu_page_id-244 menu-item menu-item-type-post_type menu-item-object-page menu-item-316">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/new-build/" rel="noopener noreferrer" target="_blank">{"New Build"}</a>
+                                <Link href="/commercial-services/new-build">{"New Build"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-322 menu-item menu-item-type-post_type menu-item-object-page menu-item-345">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/service-upgrades/" rel="noopener noreferrer" target="_blank">{"Service Upgrades"}</a>
+                                <Link href="/commercial-services/service-upgrades">{"Service Upgrades"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-326 menu-item menu-item-type-post_type menu-item-object-page menu-item-344">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/bucket-truck/" rel="noopener noreferrer" target="_blank">{"Bucket Truck"}</a>
+                                <Link href="/commercial-services/bucket-truck">{"Bucket Truck"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-329 menu-item menu-item-type-post_type menu-item-object-page menu-item-343">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/surveillance-camera-installation/" rel="noopener noreferrer" target="_blank">{"Surveillance Camera Installation"}</a>
+                                <Link href="/commercial-services/surveillance-camera-installation">{"Surveillance Camera Installation"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-334 menu-item menu-item-type-post_type menu-item-object-page menu-item-342">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/exterior-lighting/" rel="noopener noreferrer" target="_blank">{"Exterior Lighting"}</a>
+                                <Link href="/commercial-services/exterior-lighting">{"Exterior Lighting"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-337 menu-item menu-item-type-post_type menu-item-object-page menu-item-341">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/interior-lighting/" rel="noopener noreferrer" target="_blank">{"Interior Lighting"}</a>
+                                <Link href="/commercial-services/interior-lighting">{"Interior Lighting"}</Link>
                               </li>
                             </ul>
                           </li>
@@ -230,25 +230,25 @@ export function Header() {
                             <a href="#">{"About"}</a>
                           </li>
                           <li className="et_pb_menu_page_id-153 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-315">
-                            <a href="https://powerproselstg.wpenginepowered.com/commercial-services/" target="_blank" rel="noopener noreferrer">{"Commercial Services"}</a>
+                            <Link href="/commercial-services">{"Commercial Services"}</Link>
                             <ul className="sub-menu">
                               <li className="et_pb_menu_page_id-244 menu-item menu-item-type-post_type menu-item-object-page menu-item-316">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/new-build/" target="_blank" rel="noopener noreferrer">{"New Build"}</a>
+                                <Link href="/commercial-services/new-build">{"New Build"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-322 menu-item menu-item-type-post_type menu-item-object-page menu-item-345">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/service-upgrades/" target="_blank" rel="noopener noreferrer">{"Service Upgrades"}</a>
+                                <Link href="/commercial-services/service-upgrades">{"Service Upgrades"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-326 menu-item menu-item-type-post_type menu-item-object-page menu-item-344">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/bucket-truck/" target="_blank" rel="noopener noreferrer">{"Bucket Truck"}</a>
+                                <Link href="/commercial-services/bucket-truck">{"Bucket Truck"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-329 menu-item menu-item-type-post_type menu-item-object-page menu-item-343">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/surveillance-camera-installation/" target="_blank" rel="noopener noreferrer">{"Surveillance Camera Installation"}</a>
+                                <Link href="/commercial-services/surveillance-camera-installation">{"Surveillance Camera Installation"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-334 menu-item menu-item-type-post_type menu-item-object-page menu-item-342">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/exterior-lighting/" target="_blank" rel="noopener noreferrer">{"Exterior Lighting"}</a>
+                                <Link href="/commercial-services/exterior-lighting">{"Exterior Lighting"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-337 menu-item menu-item-type-post_type menu-item-object-page menu-item-341">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/interior-lighting/" target="_blank" rel="noopener noreferrer">{"Interior Lighting"}</a>
+                                <Link href="/commercial-services/interior-lighting">{"Interior Lighting"}</Link>
                               </li>
                             </ul>
                           </li>
@@ -318,25 +318,25 @@ export function Header() {
                             <a href="#">{"About"}</a>
                           </li>
                           <li className="et_pb_menu_page_id-153 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-315">
-                            <a href="https://powerproselstg.wpenginepowered.com/commercial-services/" rel="noopener noreferrer" target="_blank">{"Commercial Services"}</a>
+                            <Link href="/commercial-services">{"Commercial Services"}</Link>
                             <ul className="sub-menu">
                               <li className="et_pb_menu_page_id-244 menu-item menu-item-type-post_type menu-item-object-page menu-item-316">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/new-build/" rel="noopener noreferrer" target="_blank">{"New Build"}</a>
+                                <Link href="/commercial-services/new-build">{"New Build"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-322 menu-item menu-item-type-post_type menu-item-object-page menu-item-345">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/service-upgrades/" rel="noopener noreferrer" target="_blank">{"Service Upgrades"}</a>
+                                <Link href="/commercial-services/service-upgrades">{"Service Upgrades"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-326 menu-item menu-item-type-post_type menu-item-object-page menu-item-344">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/bucket-truck/" rel="noopener noreferrer" target="_blank">{"Bucket Truck"}</a>
+                                <Link href="/commercial-services/bucket-truck">{"Bucket Truck"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-329 menu-item menu-item-type-post_type menu-item-object-page menu-item-343">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/surveillance-camera-installation/" rel="noopener noreferrer" target="_blank">{"Surveillance Camera Installation"}</a>
+                                <Link href="/commercial-services/surveillance-camera-installation">{"Surveillance Camera Installation"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-334 menu-item menu-item-type-post_type menu-item-object-page menu-item-342">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/exterior-lighting/" rel="noopener noreferrer" target="_blank">{"Exterior Lighting"}</a>
+                                <Link href="/commercial-services/exterior-lighting">{"Exterior Lighting"}</Link>
                               </li>
                               <li className="et_pb_menu_page_id-337 menu-item menu-item-type-post_type menu-item-object-page menu-item-341">
-                                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/interior-lighting/" rel="noopener noreferrer" target="_blank">{"Interior Lighting"}</a>
+                                <Link href="/commercial-services/interior-lighting">{"Interior Lighting"}</Link>
                               </li>
                             </ul>
                           </li>
@@ -442,15 +442,15 @@ export function FeaturedServices() {
           <div className="et_pb_module et_pb_blurb et_pb_blurb_0 et_pb_text_align_left et_pb_blurb_position_top et_pb_bg_layout_light">
             <div className="et_pb_blurb_content">
               <div className="et_pb_main_blurb_image">
-                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/bucket-truck/" target="_blank" rel="noopener noreferrer" aria-label="Bucket Truck">
+                <Link href="/commercial-services/bucket-truck" aria-label="Bucket Truck">
                   <span className="et_pb_image_wrap et_pb_only_image_mode_wrap">
                     <img loading="lazy" decoding="async" width="272" height="272" src="/media/icon_01_bucket-truck.png" alt="" srcSet="/media/icon_01_bucket-truck.png 272w, /media/icon_01_bucket-truck-150x150.png 150w" sizes="(max-width: 272px) 100vw, 272px" className="et-waypoint et_pb_animation_off et_pb_animation_off_tablet et_pb_animation_off_phone wp-image-21" />
                   </span>
-                </a>
+                </Link>
               </div>
               <div className="et_pb_blurb_container">
                 <h4 className="et_pb_module_header">
-                  <a href="https://powerproselstg.wpenginepowered.com/commercial-services/bucket-truck/" target="_blank" rel="noopener noreferrer">{"Bucket Truck"}</a>
+                  <Link href="/commercial-services/bucket-truck">{"Bucket Truck"}</Link>
                 </h4>
                 <div className="et_pb_blurb_description">
                   <p>{"Bucket truck service gives our electricians access to elevated fixtures and hard-to-reach exterior wiring, including parking lot, site, and building lighting."}</p>
@@ -463,15 +463,15 @@ export function FeaturedServices() {
           <div className="et_pb_module et_pb_blurb et_pb_blurb_1 et_clickable et_pb_text_align_left et_pb_blurb_position_top et_pb_bg_layout_light">
             <div className="et_pb_blurb_content">
               <div className="et_pb_main_blurb_image">
-                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/" target="_blank" rel="noopener noreferrer" aria-label="Commercial Services">
+                <Link href="/commercial-services" aria-label="Commercial Services">
                   <span className="et_pb_image_wrap et_pb_only_image_mode_wrap">
                     <img loading="lazy" decoding="async" width="272" height="272" src="/media/icon_01_commercial-electric.png" alt="" srcSet="/media/icon_01_commercial-electric.png 272w, /media/icon_01_commercial-electric-150x150.png 150w" sizes="(max-width: 272px) 100vw, 272px" className="et-waypoint et_pb_animation_off et_pb_animation_off_tablet et_pb_animation_off_phone wp-image-22" />
                   </span>
-                </a>
+                </Link>
               </div>
               <div className="et_pb_blurb_container">
                 <h4 className="et_pb_module_header">
-                  <a href="https://powerproselstg.wpenginepowered.com/commercial-services/" target="_blank" rel="noopener noreferrer">{"Commercial Services"}</a>
+                  <Link href="/commercial-services">{"Commercial Services"}</Link>
                 </h4>
                 <div className="et_pb_blurb_description">
                   <p>{"We work with general contractors, facility managers, and business owners on tenant fit-outs, new construction, electrical service upgrades, and LED lighting retrofits across Connecticut."}</p>
@@ -600,15 +600,15 @@ export function ServiceGrid() {
           <div className="et_pb_module et_pb_blurb et_pb_blurb_3 et_pb_section_video_on_hover et_pb_text_align_left et_pb_blurb_position_top et_pb_bg_layout_light">
             <div className="et_pb_blurb_content">
               <div className="et_pb_main_blurb_image">
-                <a href="https://powerproselstg.wpenginepowered.com/commercial-services/" target="_blank" rel="noopener noreferrer" aria-label="New Build - Commercial">
+                <Link href="/commercial-services/new-build" aria-label="New Build - Commercial">
                   <span className="et_pb_image_wrap et_pb_only_image_mode_wrap">
                     <img loading="lazy" decoding="async" width="138" height="137" src="/media/icon_02_new-build-commercial.png" alt="" className="et-waypoint et_pb_animation_off et_pb_animation_off_tablet et_pb_animation_off_phone wp-image-136" />
                   </span>
-                </a>
+                </Link>
               </div>
               <div className="et_pb_blurb_container">
                 <h4 className="et_pb_module_header">
-                  <a href="https://powerproselstg.wpenginepowered.com/commercial-services/" target="_blank" rel="noopener noreferrer">{"New Build - Commercial"}</a>
+                  <Link href="/commercial-services/new-build">{"New Build - Commercial"}</Link>
                 </h4>
                 <div className="et_pb_blurb_description">
                   <p>{"Apartment communities, Offices and Storefronts all benefit from profession-al planning and electrical services."}</p>
@@ -939,7 +939,7 @@ export function Footer() {
                     </li>
                     <li>{"About"}</li>
                     <li>
-                      <a href="https://powerproselstg.wpenginepowered.com/commercial-services/" target="_blank" rel="noopener noreferrer">{"Commercial Services"}</a>
+                      <Link href="/commercial-services">{"Commercial Services"}</Link>
                     </li>
                     <li>
                       <a href="https://powerproselstg.wpenginepowered.com/residential-services/" target="_blank" rel="noopener noreferrer">{"Residential Services"}</a>

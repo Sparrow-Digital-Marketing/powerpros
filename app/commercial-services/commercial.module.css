@@ -1,0 +1,169 @@
+.hero,
+.serviceHero {
+  position: relative;
+  min-height: 540px;
+  display: flex;
+  align-items: flex-end;
+  background-color: #00151e;
+}
+
+.hero > img,
+.serviceHero > img {
+  object-fit: cover;
+}
+
+.serviceHero::after {
+  position: absolute;
+  inset: 0;
+  background: rgb(0 0 0 / 15%);
+  content: "";
+}
+
+.heroTitle {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 40px 5%;
+  text-align: center;
+  text-shadow: 0 1px 4px rgb(0 0 0 / 80%);
+}
+
+/* Only the overview photo needs a separate title band. */
+.hero .heroTitle {
+  background: rgb(0 0 0 / 40%);
+}
+
+.page .heroTitle h1 {
+  margin: 0 auto;
+  padding: 0 0 10px;
+  color: #fff;
+  font-size: 56px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.cardSection {
+  padding: 4vw 5%;
+  background: #00151e;
+}
+
+.page .cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.cards li:nth-child(5) {
+  grid-column: 2;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  height: 100%;
+  padding: 24px 16px 34px;
+  border-radius: 15px;
+  background: #fff;
+  color: #00151e;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.2;
+  text-align: center;
+  transition: background-color 180ms ease;
+}
+
+.card:hover {
+  background: #f0cd33;
+  color: #00151e;
+}
+
+.card img {
+  object-fit: contain;
+}
+
+.card span span {
+  display: block;
+}
+
+.copy {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5.5%;
+  padding: 6vw 5%;
+  background: #fff;
+  color: #666;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+.copy p:last-child {
+  padding-bottom: 0;
+}
+
+.video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-top: 20px;
+  border: 0;
+}
+
+@media (max-width: 980px) {
+  .hero,
+  .serviceHero {
+    min-height: 440px;
+  }
+
+  .page .heroTitle h1 {
+    font-size: 42px;
+  }
+
+  .page .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cards li:nth-child(5) {
+    grid-column: auto;
+  }
+
+  .card {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero,
+  .serviceHero {
+    min-height: 380px;
+  }
+
+  .heroTitle {
+    padding: 24px 5% 40px;
+  }
+
+  .page .heroTitle h1 {
+    font-size: clamp(28px, 9vw, 36px);
+  }
+
+  .copy {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 44px 5%;
+  }
+
+  .cardSection {
+    padding-block: 35px;
+  }
+
+  .page .cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+}
