@@ -9,6 +9,7 @@ import { electricianId, StructuredData, websiteId } from "../structured-data";
 import serviceStyles from "../commercial-services/commercial.module.css";
 import { projects, projectTerms } from "./project-data";
 import { ProjectPhotos } from "./project-gallery";
+import { ResidentialNewBuildCopy } from "./residential-new-build-copy";
 import { linkedPages, samplePost, type SourcePage } from "./routes";
 import styles from "./source-pages.module.css";
 
@@ -86,7 +87,7 @@ function ResidentialContent({ page }: { page: Extract<SourcePage, { kind: "resid
   return (
     <>
       <ServiceHero title={page.title} image={page.image} />
-      <ServiceCopy />
+      {page.path === "/residential-services/new-build" ? <ResidentialNewBuildCopy /> : <ServiceCopy />}
       <ServiceGallery label="Residential electrical project photo carousel" />
       <div className="et-l et-l--post"><QuoteForm /></div>
     </>
