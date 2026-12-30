@@ -16,6 +16,7 @@ import {
 } from "./content";
 import styles from "./commercial.module.css";
 import { ServiceCopy, ServiceGallery, ServiceHero } from "../service-sections";
+import { ServiceUpgradesCopy } from "./service-upgrades-copy";
 
 function pageDetails(service?: CommercialService) {
   return {
@@ -114,12 +115,16 @@ export function CommercialPage({ service }: { service?: CommercialService }) {
           <main id="main-content" className={styles.page}>
             <ServiceHero title={title} image={image} titleBand={!service} />
             {!service && <CommercialCards />}
-            <ServiceCopy
-              video={newBuild?.video}
-              afterVideo={newBuild && <NewBuildVideoCopy />}
-            >
-              {newBuild && <NewBuildCopy installationServices={newBuild.installationServices} />}
-            </ServiceCopy>
+            {service?.slug === "service-upgrades" ? (
+              <ServiceUpgradesCopy />
+            ) : (
+              <ServiceCopy
+                video={newBuild?.video}
+                afterVideo={newBuild && <NewBuildVideoCopy />}
+              >
+                {newBuild && <NewBuildCopy installationServices={newBuild.installationServices} />}
+              </ServiceCopy>
+            )}
             {service && <ServiceGallery label="Commercial electrical project photo carousel" />}
             <div className="et-l et-l--post"><QuoteForm /></div>
           </main>
@@ -137,7 +142,7 @@ function NewBuildCopy({
   installationServices: CommercialNewBuild["installationServices"];
 }) {
   return (
-    <div className={styles.newBuildCopy}>
+    <div className={styles.serviceBodyCopy}>
       <h2>Commercial Electrical Services for New Construction in Connecticut</h2>
       <p>
         Building a new commercial facility requires a dependable electrical infrastructure designed to support operational efficiency, safety, productivity, and future growth. Our professional commercial electricians provide comprehensive electrical services for new construction projects throughout Connecticut. From initial planning and electrical system design to final installation and testing, we work closely with general contractors, architects, engineers, developers, and property owners to help keep projects on schedule and within budget.
@@ -156,7 +161,7 @@ function NewBuildCopy({
 
 function NewBuildVideoCopy() {
   return (
-    <div className={styles.newBuildCopy}>
+    <div className={styles.serviceBodyCopy}>
       <h2>Building for Safety, Efficiency, and Future Growth</h2>
       <p>
         A professionally installed electrical system is essential to the long-term performance of any commercial property. We prioritize workmanship, energy efficiency, accessibility, and compliance with applicable Connecticut building codes and National Electrical Code (NEC) requirements.
