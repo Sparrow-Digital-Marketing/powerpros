@@ -44,9 +44,8 @@ export const commercialServices = [
     cardLines: ["Commercial", "New", "Build"],
     icon: "icon_02_new-build-commercial.png",
     video: {
-      src: "https://www.tiktok.com/player/v1/7719730057857518878?rel=0",
-      title: "Commercial New Build video on TikTok",
-      tiktokUrl: "https://www.tiktok.com/@power.pros.electri8/video/7719730057857518878",
+      src: "https://www.youtube.com/embed/O7d7t9BJfq4?si=Me859vuXg8-qGMv9",
+      title: "Commercial New Build video",
     },
   },
   {
