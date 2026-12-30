@@ -10,6 +10,7 @@ import serviceStyles from "../commercial-services/commercial.module.css";
 import { projects, projectTerms } from "./project-data";
 import { ProjectPhotos } from "./project-gallery";
 import { ResidentialExteriorLightingCopy } from "./residential-exterior-lighting-copy";
+import { ResidentialInteriorLightingCopy } from "./residential-interior-lighting-copy";
 import { ResidentialNewBuildCopy } from "./residential-new-build-copy";
 import { ResidentialServiceUpgradesCopy } from "./residential-service-upgrades-copy";
 import { linkedPages, samplePost, type SourcePage } from "./routes";
@@ -107,6 +108,8 @@ function ResidentialContent({ page }: { page: Extract<SourcePage, { kind: "resid
         <ResidentialServiceUpgradesCopy />
       ) : page.path === "/residential-services/exterior-lighting" ? (
         <ResidentialExteriorLightingCopy serviceCatalog={page.serviceCatalog} />
+      ) : page.path === "/residential-services/interior-lighting" ? (
+        <ResidentialInteriorLightingCopy />
       ) : (
         <ServiceCopy />
       )}
