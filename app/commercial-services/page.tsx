@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { business } from "../business";
 import { commercialMetadata, CommercialPage } from "./commercial-page";
@@ -74,6 +75,22 @@ export default function CommercialServicesPage() {
               Choose Power Pros Electrical Services for your next commercial electrical installation, renovation, or infrastructure upgrade. Call{" "}
               <a href={`tel:${business.phone.international}`}>{business.phone.display}</a> today to discuss your project requirements and request a quote.
             </p>
+            <div className={styles.wiringPhotos}>
+              <Image
+                src="/media/commercial-electrical-wiring-001.jpg"
+                alt="Electrician working on wiring inside an exposed stud wall"
+                width={1000}
+                height={650}
+                sizes="(max-width: 479px) 90vw, (max-width: 767px) 45vw, 21vw"
+              />
+              <Image
+                src="/media/commercial-electrical-wiring-002.jpg"
+                alt="Worker installing underground conduit at a construction site"
+                width={1000}
+                height={650}
+                sizes="(max-width: 479px) 90vw, (max-width: 767px) 45vw, 21vw"
+              />
+            </div>
           </div>
         </div>
       }
