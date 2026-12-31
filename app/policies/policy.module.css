@@ -1,0 +1,39 @@
+.policy {
+  max-width: 82ch;
+  margin-inline: auto;
+  padding: clamp(32px, 6vw, 80px) 24px;
+  color: #24333a;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.policy h1,
+.policy h2 {
+  color: #00151e;
+  line-height: 1.25;
+}
+
+.policy h1 {
+  font-size: clamp(32px, 5vw, 48px);
+}
+
+.policy h2 {
+  margin-top: 1.3em;
+  font-size: 1.2em;
+}
+
+.policy ul {
+  list-style: disc;
+  padding-inline-start: 1.5em;
+  margin-bottom: 1em;
+}
+
+.policy a {
+  color: #00151e;
+  text-decoration: underline;
+}
+
+.notice {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
