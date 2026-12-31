@@ -494,7 +494,19 @@ export function FeaturedServices() {
                   <Link href="/residential-services">{"Residential Services"}</Link>
                 </h4>
                 <div className="et_pb_blurb_description">
-                  <p>{"Our residential electricians handle wiring for new homes, electrical service upgrades, and interior and exterior lighting."}</p>
+                  <p>
+                    Our{" "}
+                    <Link className="home-service-copy-link" href="/residential-services">residential</Link>
+                    {" electricians handle wiring for "}
+                    <Link className="home-service-copy-link" href="/residential-services/new-build">new homes</Link>
+                    {", "}
+                    <Link className="home-service-copy-link" href="/residential-services/service-upgrades">electrical service upgrades</Link>
+                    {", and "}
+                    <Link className="home-service-copy-link" href="/residential-services/interior-lighting">interior</Link>
+                    {" and "}
+                    <Link className="home-service-copy-link" href="/residential-services/exterior-lighting">exterior lighting</Link>
+                    .
+                  </p>
                 </div>
               </div>
             </div>
