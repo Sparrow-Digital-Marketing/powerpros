@@ -6,6 +6,14 @@ import styles from "./commercial.module.css";
 
 export const metadata = commercialMetadata();
 
+const faqQuestions = [
+  "What commercial electrical services does Power Pros provide in Connecticut?",
+  "What areas of Connecticut does Power Pros Electrical Services serve?",
+  "What types of businesses does Power Pros work with?",
+  "When should a business upgrade its commercial electrical panel?",
+  "Does Power Pros provide electrical installations for new commercial construction?",
+];
+
 export default function CommercialServicesPage() {
   return (
     <CommercialPage
@@ -68,6 +76,14 @@ export default function CommercialServicesPage() {
             </p>
           </div>
         </div>
+      }
+      afterQuote={
+        <section className={`${styles.faq} ${styles.serviceBodyCopy}`} aria-labelledby="commercial-services-faq">
+          <h2 id="commercial-services-faq">FAQs for Commercial Electrical Service in Connecticut</h2>
+          <ol>
+            {faqQuestions.map((question) => <li key={question}>{question}</li>)}
+          </ol>
+        </section>
       }
     />
   );

@@ -146,12 +146,14 @@ export function CommercialPage({
   heading,
   body,
   afterGallery,
+  afterQuote,
   schema = <CommercialSchema service={service} />,
 }: {
   service?: CommercialService;
   heading?: string;
   body?: ReactNode;
   afterGallery?: ReactNode;
+  afterQuote?: ReactNode;
   schema?: ReactNode;
 }) {
   const { title, image } = pageDetails(service);
@@ -186,6 +188,7 @@ export function CommercialPage({
             {service && <ServiceGallery label="Commercial electrical project photo carousel" />}
             {afterGallery}
             <div className="et-l et-l--post"><QuoteForm /></div>
+            {afterQuote}
           </main>
           <Footer />
         </div>
