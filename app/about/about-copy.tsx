@@ -78,10 +78,6 @@ function AboutVideoCopy() {
         At Power Pros Electrical Services, our reputation is built on the work we perform and the relationships we develop. We understand that our success depends on the success and satisfaction of our customers.
       </p>
       <p>Explore our <Link href="/projects">electrical contracting projects</Link> to learn more about our capabilities and the industries we serve.</p>
-      <p>
-        Whether you are planning a new development, renovating a commercial property or improving your home&apos;s electrical system, we are ready to help.
-      </p>
-      <p><a href="#quote">Contact us today</a> or call <a href={`tel:${business.phone.international}`}>{business.phone.display}</a> to discuss your next electrical project.</p>
     </div>
   );
 }

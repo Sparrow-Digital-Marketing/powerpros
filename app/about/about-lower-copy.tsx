@@ -6,24 +6,7 @@ export function AboutLowerCopy() {
   return (
     <div className={styles.copy}>
       <div className={styles.serviceBodyCopy}>
-        <h2>Professionalism. Consistency. Integrity.</h2>
-        <p>
-          Power Pros Electrical Services, LLC is a locally owned, licensed and insured electrical contracting company based in Meriden, Connecticut. We provide comprehensive commercial and residential electrical services throughout Connecticut and surrounding areas, combining technical expertise, quality craftsmanship and responsive customer service.
-        </p>
-        <p>
-          From complex commercial electrical installations to residential electrical improvements, our team understands that every project represents an investment in the safety, functionality and future of your property. We approach every assignment with professionalism, attention to detail and respect for our customers.
-        </p>
-        <h2>More Than an Electrical Contractor</h2>
-        <p>
-          At Power Pros, we believe successful projects begin with strong working relationships. We collaborate with business owners, facility managers, general contractors, property management companies, real estate developers, government agencies and homeowners.
-        </p>
-        <p>
-          Our staff of full-time electricians provides the manpower, equipment and technical knowledge necessary to accommodate projects of varying sizes and complexity. Whether working independently or as an electrical subcontractor, we recognize the importance of communication, scheduling, job site safety and coordination with other trades.
-        </p>
         <h2>Commercial Electrical Expertise</h2>
-        <p>
-          Our comprehensive commercial electrical services support businesses and organizations across a diverse range of industries. We understand the unique electrical requirements of different commercial environments, including:
-        </p>
         <ul>
           <li>Health and fitness facilities</li>
           <li>Restaurants and hospitality establishments</li>
@@ -35,6 +18,13 @@ export function AboutLowerCopy() {
         </ul>
         <p>
           Our capabilities include commercial new construction, electrical service upgrades, tenant improvements, surveillance camera installations, energy-efficient lighting and specialized bucket truck services.
+        </p>
+        <h2>Proudly Serving Connecticut</h2>
+        <p>
+          With operations in Meriden and Wallingford, Power Pros Electrical Services serves communities throughout Connecticut, including Hartford, New Haven, Waterbury, Middletown, Cheshire, Hamden, Bristol, New Britain, Bridgeport, Stamford, Norwalk, Danbury, Milford, Fairfield and surrounding towns.
+        </p>
+        <p>
+          From commercial construction in Connecticut&apos;s largest cities to residential improvements in its smaller communities, we bring professional electrical services directly to our customers.
         </p>
       </div>
       <div className={styles.serviceBodyCopy}>
@@ -51,13 +41,6 @@ export function AboutLowerCopy() {
         </p>
         <p>
           We take pride in maintaining organized job sites, communicating with customers and providing competitive pricing without compromising workmanship. Our goal is to build lasting relationships by earning our customers&apos; confidence, one project at a time.
-        </p>
-        <h2>Proudly Serving Connecticut</h2>
-        <p>
-          With operations in Meriden and Wallingford, Power Pros Electrical Services serves communities throughout Connecticut, including Hartford, New Haven, Waterbury, Middletown, Cheshire, Hamden, Bristol, New Britain, Bridgeport, Stamford, Norwalk, Danbury, Milford, Fairfield and surrounding towns.
-        </p>
-        <p>
-          From commercial construction in Connecticut&apos;s largest cities to residential improvements in its smaller communities, we bring professional electrical services directly to our customers.
         </p>
         <h2>Powering Businesses, Homes and Communities</h2>
         <p>
