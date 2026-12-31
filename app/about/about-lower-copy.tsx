@@ -7,7 +7,9 @@ export function AboutLowerCopy() {
   return (
     <div className={styles.copy}>
       <div className={styles.serviceBodyCopy}>
-        <h2>Proudly Serving Connecticut</h2>
+        <h2 id="proudly-serving-connecticut" style={{ scrollMarginBlockStart: "120px" }}>
+          Proudly Serving Connecticut
+        </h2>
         <p>
           With operations in Meriden and Wallingford, Power Pros Electrical Services serves communities throughout Connecticut, including Hartford, New Haven, Waterbury, Middletown, Cheshire, Hamden, Bristol, New Britain, Bridgeport, Stamford, Norwalk, Danbury, Milford, Fairfield and surrounding towns.
         </p>
@@ -18,9 +20,9 @@ export function AboutLowerCopy() {
           src="/media/connecticut001.jpg"
           width={1000}
           height={668}
-          sizes="(max-width: 767px) 45vw, 21.5vw"
+          sizes="(max-width: 767px) 67.5vw, 32vw"
           alt="Map of Connecticut showing cities served by Power Pros"
-          style={{ display: "block", width: "50%", height: "auto", marginBlockStart: "3em" }}
+          style={{ display: "block", width: "75%", height: "auto", marginBlockStart: "3em" }}
         />
       </div>
       <div className={styles.serviceBodyCopy}>
