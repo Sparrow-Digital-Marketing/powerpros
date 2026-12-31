@@ -2,7 +2,7 @@ export const residentialPages = [
   {
     path: "/residential-services",
     title: "Residential Services",
-    image: "/media/service-header-residential.jpg",
+    image: "/media/main_services_residential.jpg",
   },
   {
     path: "/residential-services/new-build",
