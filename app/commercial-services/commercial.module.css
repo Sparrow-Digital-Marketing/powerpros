@@ -107,6 +107,25 @@
   padding-bottom: 0;
 }
 
+.wiringPhotos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 2.5vw, 36px);
+  margin-block-start: clamp(24px, 3.5vw, 56px);
+}
+
+.wiringPhotos img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 479px) {
+  .wiringPhotos {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 .faq {
   padding: max(44px, 6vw) 5%;
   background: #fff;
