@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { AboutCopy } from "./about-copy";
+import { AboutLowerCopy } from "./about-lower-copy";
 import { business } from "../business";
 import { commercialMetadata, CommercialPage } from "../commercial-services/commercial-page";
 import { commercialServices } from "../commercial-services/content";
@@ -28,6 +29,7 @@ export default function AboutPage() {
       service={newBuild}
       heading={title}
       body={<AboutCopy />}
+      afterGallery={<AboutLowerCopy />}
       schema={
         <StructuredData
           nodes={[
