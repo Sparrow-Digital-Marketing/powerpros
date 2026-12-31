@@ -13,6 +13,7 @@ import { ResidentialExteriorLightingCopy } from "./residential-exterior-lighting
 import { ResidentialInteriorLightingCopy } from "./residential-interior-lighting-copy";
 import { ResidentialNewBuildCopy } from "./residential-new-build-copy";
 import { ResidentialOverviewCopy } from "./residential-overview-copy";
+import { ResidentialOverviewFaq } from "./residential-overview-faq";
 import { ResidentialServiceUpgradesCopy } from "./residential-service-upgrades-copy";
 import { linkedPages, samplePost, type SourcePage } from "./routes";
 import styles from "./source-pages.module.css";
@@ -116,6 +117,7 @@ function ResidentialContent({ page }: { page: Extract<SourcePage, { kind: "resid
       )}
       <ServiceGallery label="Residential electrical project photo carousel" />
       <div className="et-l et-l--post"><QuoteForm /></div>
+      {page.path === "/residential-services" && <ResidentialOverviewFaq />}
     </>
   );
 }
