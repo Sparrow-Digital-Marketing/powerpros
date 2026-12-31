@@ -607,19 +607,17 @@ export function ServiceGrid() {
   return (
     <div className="et_pb_section et_pb_section_4 et_pb_with_background et_section_regular">
       <div className="et_pb_row et_pb_row_3 et_pb_equal_columns et_pb_gutters2">
-        <div className="et_pb_column et_pb_column_1_3 et_pb_column_6 et_pb_section_video_on_hover et_pb_css_mix_blend_mode_passthrough">
+        <Link href="/commercial-services/new-build" aria-labelledby="home-card-commercial-new-build" className="home-service-card-link et_pb_column et_pb_column_1_3 et_pb_column_6 et_pb_section_video_on_hover et_pb_css_mix_blend_mode_passthrough">
           <div className="et_pb_module et_pb_blurb et_pb_blurb_3 et_pb_section_video_on_hover et_pb_text_align_left et_pb_blurb_position_top et_pb_bg_layout_light">
             <div className="et_pb_blurb_content">
               <div className="et_pb_main_blurb_image">
-                <Link href="/commercial-services/new-build" aria-label="New Build - Commercial">
-                  <span className="et_pb_image_wrap et_pb_only_image_mode_wrap">
-                    <img loading="lazy" decoding="async" width="138" height="137" src="/media/icon_02_new-build-commercial.png" alt="" className="et-waypoint et_pb_animation_off et_pb_animation_off_tablet et_pb_animation_off_phone wp-image-136" />
-                  </span>
-                </Link>
+                <span className="et_pb_image_wrap et_pb_only_image_mode_wrap">
+                  <img loading="lazy" decoding="async" width="138" height="137" src="/media/icon_02_new-build-commercial.png" alt="" className="et-waypoint et_pb_animation_off et_pb_animation_off_tablet et_pb_animation_off_phone wp-image-136" />
+                </span>
               </div>
               <div className="et_pb_blurb_container">
-                <h4 className="et_pb_module_header">
-                  <Link href="/commercial-services/new-build">{"New Build - Commercial"}</Link>
+                <h4 className="et_pb_module_header" id="home-card-commercial-new-build">
+                  {"New Build - Commercial"}
                 </h4>
                 <div className="et_pb_blurb_description">
                   <p>{"Apartment communities, Offices and Storefronts all benefit from profession-al planning and electrical services."}</p>
@@ -627,8 +625,8 @@ export function ServiceGrid() {
               </div>
             </div>
           </div>
-        </div>
-        <div className="et_pb_column et_pb_column_1_3 et_pb_column_7 et_pb_section_video_on_hover et_pb_css_mix_blend_mode_passthrough">
+        </Link>
+        <Link href="/commercial-services/service-upgrades" aria-labelledby="home-card-renovations" className="home-service-card-link et_pb_column et_pb_column_1_3 et_pb_column_7 et_pb_section_video_on_hover et_pb_css_mix_blend_mode_passthrough">
           <div className="et_pb_module et_pb_blurb et_pb_blurb_4 et_pb_section_video_on_hover et_pb_text_align_left et_pb_blurb_position_top et_pb_bg_layout_light">
             <div className="et_pb_blurb_content">
               <div className="et_pb_main_blurb_image">
@@ -637,15 +635,15 @@ export function ServiceGrid() {
                 </span>
               </div>
               <div className="et_pb_blurb_container">
-                <h4 className="et_pb_module_header">
+                <h4 className="et_pb_module_header" id="home-card-renovations">
                   <span>{"Renovations"}</span>
                 </h4>
                 <div className="et_pb_blurb_description">{"Add greater electical services to improve safety and service capabilities in commercial locations."}</div>
               </div>
             </div>
           </div>
-        </div>
-        <div className="et_pb_column et_pb_column_1_3 et_pb_column_8 et_pb_section_video_on_hover et_pb_css_mix_blend_mode_passthrough et-last-child">
+        </Link>
+        <Link href="/projects/project-management" aria-labelledby="home-card-project-management" className="home-service-card-link et_pb_column et_pb_column_1_3 et_pb_column_8 et_pb_section_video_on_hover et_pb_css_mix_blend_mode_passthrough et-last-child">
           <div className="et_pb_module et_pb_blurb et_pb_blurb_5 et_pb_section_video_on_hover et_pb_text_align_left et_pb_blurb_position_top et_pb_bg_layout_light">
             <div className="et_pb_blurb_content">
               <div className="et_pb_main_blurb_image">
@@ -654,17 +652,17 @@ export function ServiceGrid() {
                 </span>
               </div>
               <div className="et_pb_blurb_container">
-                <h4 className="et_pb_module_header">
+                <h4 className="et_pb_module_header" id="home-card-project-management">
                   <span>{"Project Mamagement"}</span>
                 </h4>
                 <div className="et_pb_blurb_description">{"Our team can work with your contractors to ensure safe and reliable installation and schedules."}</div>
               </div>
             </div>
           </div>
-        </div>
+        </Link>
       </div>
       <div className="et_pb_row et_pb_row_4 et_pb_equal_columns et_pb_gutters2">
-        <div className="et_pb_column et_pb_column_1_3 et_pb_column_9 et_pb_section_video_on_hover et_pb_css_mix_blend_mode_passthrough">
+        <Link href="/residential-services/new-build" aria-labelledby="home-card-residential-new-build" className="home-service-card-link et_pb_column et_pb_column_1_3 et_pb_column_9 et_pb_section_video_on_hover et_pb_css_mix_blend_mode_passthrough">
           <div className="et_pb_module et_pb_blurb et_pb_blurb_6 et_pb_section_video_on_hover et_pb_text_align_left et_pb_blurb_position_top et_pb_bg_layout_light">
             <div className="et_pb_blurb_content">
               <div className="et_pb_main_blurb_image">
@@ -673,14 +671,14 @@ export function ServiceGrid() {
                 </span>
               </div>
               <div className="et_pb_blurb_container">
-                <h4 className="et_pb_module_header">
+                <h4 className="et_pb_module_header" id="home-card-residential-new-build">
                   <span>{"New Build - Residential"}</span>
                 </h4>
                 <div className="et_pb_blurb_description">{"New Homes require a reliable and safe electrical services for today’s de-manding lifestyles."}</div>
               </div>
             </div>
           </div>
-        </div>
+        </Link>
         <div className="et_pb_column et_pb_column_1_3 et_pb_column_10 et_pb_section_video_on_hover et_pb_css_mix_blend_mode_passthrough">
           <div className="et_pb_module et_pb_blurb et_pb_blurb_7 et_pb_section_video_on_hover et_pb_text_align_left et_pb_blurb_position_top et_pb_bg_layout_light">
             <div className="et_pb_blurb_content">
@@ -693,7 +691,17 @@ export function ServiceGrid() {
                 <h4 className="et_pb_module_header">
                   <span>{"Lighting Installation"}</span>
                 </h4>
-                <div className="et_pb_blurb_description">{"From the kitchen to the parking lot, interior and exterior installations for proper lighting."}</div>
+                <div className="et_pb_blurb_description">
+                  From the{" "}
+                  <Link className="home-service-copy-link" href="/residential-services/interior-lighting">kitchen</Link>
+                  {" to the "}
+                  <Link className="home-service-copy-link" href="/commercial-services/exterior-lighting">parking lot</Link>
+                  {", "}
+                  <Link className="home-service-copy-link" href="/residential-services/interior-lighting">interior</Link>
+                  {" and "}
+                  <Link className="home-service-copy-link" href="/residential-services/exterior-lighting">exterior</Link>
+                  {" installations for proper lighting."}
+                </div>
               </div>
             </div>
           </div>
