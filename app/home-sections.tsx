@@ -640,7 +640,7 @@ export function ServiceGrid() {
                 <h4 className="et_pb_module_header">
                   <span>{"Renovations"}</span>
                 </h4>
-                <div className="et_pb_blurb_description">{"Add greater electical services to improve safety and service cpabilities in commercial locations."}</div>
+                <div className="et_pb_blurb_description">{"Add greater electical services to improve safety and service capabilities in commercial locations."}</div>
               </div>
             </div>
           </div>
