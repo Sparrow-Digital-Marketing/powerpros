@@ -47,6 +47,8 @@ export function commercialMetadata(service?: CommercialService): Metadata {
 
 function CommercialSchema({ service }: { service?: CommercialService }) {
   const { title, description, url, image } = pageDetails(service);
+  const serviceId = url + "#service";
+  const listId = url + "#services";
   const page = {
     "@type": service ? "WebPage" : "CollectionPage",
     "@id": url + "#webpage",
@@ -55,42 +57,69 @@ function CommercialSchema({ service }: { service?: CommercialService }) {
     description,
     inLanguage: "en-US",
     isPartOf: { "@id": websiteId },
-    mainEntity: { "@id": url + (service ? "#service" : "#services") },
+    mainEntity: service ? { "@id": serviceId } : [{ "@id": serviceId }, { "@id": listId }],
     primaryImageOfPage: { "@type": "ImageObject", url: new URL(image, business.url).href },
   };
-  const subject = service ? {
+  const subject = {
     "@type": "Service",
-    "@id": url + "#service",
+    "@id": serviceId,
     name: title,
     description,
     url,
     provider: { "@id": electricianId, "@type": "Electrician", name: business.name, url: business.url },
     areaServed: { "@type": "State", name: "Connecticut" },
-    ...("serviceType" in service && { serviceType: service.serviceType }),
-    ...("audienceType" in service && {
-      audience: { "@type": "BusinessAudience", audienceType: service.audienceType },
-    }),
-    ...("serviceCatalog" in service && {
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: service.serviceCatalog.title,
-        itemListElement: service.serviceCatalog.items.map((name) => ({
-          "@type": "Offer",
-          itemOffered: { "@type": "Service", name },
-        })),
-      },
-    }),
-  } : {
+  };
+
+  if (service) {
+    return <StructuredData nodes={[page, {
+      ...subject,
+      ...("serviceType" in service && { serviceType: service.serviceType }),
+      ...("audienceType" in service && {
+        audience: { "@type": "BusinessAudience", audienceType: service.audienceType },
+      }),
+      ...("serviceCatalog" in service && {
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: service.serviceCatalog.title,
+          itemListElement: service.serviceCatalog.items.map((name) => ({
+            "@type": "Offer",
+            itemOffered: { "@type": "Service", name },
+          })),
+        },
+      }),
+    }]} />;
+  }
+
+  const services = commercialServices.map(({ slug, title: name }) => ({
+    name,
+    url: new URL(commercialServicePath(slug), business.url).href,
+  }));
+  const overviewService = {
+    ...subject,
+    serviceType: "Commercial electrical services",
+    audience: {
+      "@type": "BusinessAudience",
+      audienceType: "Businesses, property owners, general contractors, and real estate developers",
+    },
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Commercial Electrical Services",
+      itemListElement: services.map((item) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", "@id": item.url + "#service", ...item },
+      })),
+    },
+  };
+  const serviceList = {
     "@type": "ItemList",
-    "@id": url + "#services",
-    itemListElement: commercialServices.map((item, index) => ({
+    "@id": listId,
+    itemListElement: services.map((item, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      name: item.title,
-      url: new URL(commercialServicePath(item.slug), business.url).href,
+      ...item,
     })),
   };
-  return <StructuredData nodes={[page, subject]} />;
+  return <StructuredData nodes={[page, overviewService, serviceList]} />;
 }
 
 function CommercialCards() {
