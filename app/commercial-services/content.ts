@@ -54,7 +54,7 @@ export const commercialOverview = {
     "Electrical contractors for transportation facilities",
     "Electrical contractors for commercial new construction",
   ],
-  image: "main_services_commercial.jpg",
+  image: "service-header-commercial-overview.jpg",
 };
 
 export const commercialServices = [
