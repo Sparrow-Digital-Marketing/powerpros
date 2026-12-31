@@ -472,7 +472,9 @@ export function FeaturedServices() {
                     <Link className="home-service-copy-link" href="/commercial-services/new-build">new construction</Link>
                     {", "}
                     <Link className="home-service-copy-link" href="/commercial-services/service-upgrades">electrical service upgrades</Link>
-                    {", and LED lighting retrofits across Connecticut."}
+                    {", and LED lighting retrofits across "}
+                    <Link className="home-service-copy-link" href="/about?utm_source=openbot#proudly-serving-connecticut">Connecticut</Link>
+                    .
                   </p>
                 </div>
               </div>
