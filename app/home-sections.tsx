@@ -706,7 +706,7 @@ export function ServiceGrid() {
             </div>
           </div>
         </div>
-        <div className="et_pb_column et_pb_column_1_3 et_pb_column_11 et_pb_section_video_on_hover et_pb_css_mix_blend_mode_passthrough et-last-child">
+        <Link href="/commercial-services" aria-labelledby="home-card-tenant-improvements" className="home-service-card-link et_pb_column et_pb_column_1_3 et_pb_column_11 et_pb_section_video_on_hover et_pb_css_mix_blend_mode_passthrough et-last-child">
           <div className="et_pb_module et_pb_blurb et_pb_blurb_8 et_pb_section_video_on_hover et_pb_text_align_left et_pb_blurb_position_top et_pb_bg_layout_light">
             <div className="et_pb_blurb_content">
               <div className="et_pb_main_blurb_image">
@@ -715,14 +715,14 @@ export function ServiceGrid() {
                 </span>
               </div>
               <div className="et_pb_blurb_container">
-                <h4 className="et_pb_module_header">
+                <h4 className="et_pb_module_header" id="home-card-tenant-improvements">
                   <span>{"Tenant Improvements"}</span>
                 </h4>
                 <div className="et_pb_blurb_description">{"Renovate and improve commercial space for your business and your business tenants."}</div>
               </div>
             </div>
           </div>
-        </div>
+        </Link>
       </div>
     </div>
   );
