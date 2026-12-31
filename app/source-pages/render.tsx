@@ -4,7 +4,7 @@ import Link from "next/link";
 import { business } from "../business";
 import { HomeInteractions } from "../home-interactions";
 import { Footer, Header, QuoteForm } from "../home-sections";
-import { ServiceCopy, ServiceGallery, ServiceHero } from "../service-sections";
+import { ServiceGallery, ServiceHero } from "../service-sections";
 import { electricianId, StructuredData, websiteId } from "../structured-data";
 import serviceStyles from "../commercial-services/commercial.module.css";
 import { projects, projectTerms } from "./project-data";
@@ -12,6 +12,7 @@ import { ProjectPhotos } from "./project-gallery";
 import { ResidentialExteriorLightingCopy } from "./residential-exterior-lighting-copy";
 import { ResidentialInteriorLightingCopy } from "./residential-interior-lighting-copy";
 import { ResidentialNewBuildCopy } from "./residential-new-build-copy";
+import { ResidentialOverviewCopy } from "./residential-overview-copy";
 import { ResidentialServiceUpgradesCopy } from "./residential-service-upgrades-copy";
 import { linkedPages, samplePost, type SourcePage } from "./routes";
 import styles from "./source-pages.module.css";
@@ -111,7 +112,7 @@ function ResidentialContent({ page }: { page: Extract<SourcePage, { kind: "resid
       ) : page.path === "/residential-services/interior-lighting" ? (
         <ResidentialInteriorLightingCopy serviceCatalog={page.serviceCatalog} />
       ) : (
-        <ServiceCopy />
+        <ResidentialOverviewCopy />
       )}
       <ServiceGallery label="Residential electrical project photo carousel" />
       <div className="et-l et-l--post"><QuoteForm /></div>
