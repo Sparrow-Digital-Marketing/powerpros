@@ -1,5 +1,6 @@
 type PolicyBlock =
-  | { kind: "heading" | "paragraph" | "privacy-link"; text: string }
+  | { kind: "heading" | "paragraph"; text: string }
+  | { kind: "link"; text: string; href: string; label: string }
   | { kind: "list"; items: string[] };
 
 export const privacyPolicy: PolicyBlock[] = [
@@ -111,8 +112,10 @@ export const privacyPolicy: PolicyBlock[] = [
     "text": "CONTACTING US"
   },
   {
-    "kind": "paragraph",
-    "text": "If there are any questions regarding this privacy policy, please contact us."
+    "kind": "link",
+    "text": "If there are any questions regarding this privacy policy, ",
+    "href": "/#quote",
+    "label": "please contact us"
   }
 ];
 
@@ -198,8 +201,10 @@ export const termsAndConditions: PolicyBlock[] = [
     "text": "PRIVACY POLICY"
   },
   {
-    "kind": "privacy-link",
-    "text": "Information regarding protection of your personal information can be found "
+    "kind": "link",
+    "text": "Information regarding protection of your personal information can be found ",
+    "href": "/privacy-policy",
+    "label": "here"
   },
   {
     "kind": "heading",

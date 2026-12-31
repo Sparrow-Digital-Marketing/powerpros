@@ -7,6 +7,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "/",
     "/about",
+    "/privacy-policy",
+    "/terms-and-conditions",
     commercialPath,
     ...commercialServices.map(({ slug }) => commercialServicePath(slug)),
     ...publishedPages.map(({ path }) => path),

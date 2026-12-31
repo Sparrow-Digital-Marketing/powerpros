@@ -11,7 +11,6 @@ export function policyMetadata(title: string, path: string): Metadata {
   return {
     title: `${title} | Power Pros Electrical Services`,
     alternates: { canonical: new URL(path, business.url).href },
-    robots: { index: false, follow: false },
   };
 }
 
@@ -37,14 +36,13 @@ export function PolicyPage({ title, path, blocks }: {
         <div id="et-main-area">
           <main id="main-content" className={styles.policy}>
             <h1>{title}</h1>
-            <p className={styles.notice}>Draft for review</p>
             {blocks.map((block) => {
               if (block.kind === "list") {
                 return <ul key={block.items[0]}>{block.items.map((item) => <li key={item}>{item}</li>)}</ul>;
               }
               if (block.kind === "heading") return <h2 key={block.text}>{block.text}</h2>;
-              if (block.kind === "privacy-link") {
-                return <p key={block.text}>{block.text}<Link href="/privacy-policy">here</Link>.</p>;
+              if (block.kind === "link") {
+                return <p key={block.text}>{block.text}<Link href={block.href}>{block.label}</Link>.</p>;
               }
               return <p key={block.text}>{block.text}</p>;
             })}
