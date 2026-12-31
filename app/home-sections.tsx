@@ -881,7 +881,10 @@ export function Footer() {
                 </Link>
               </div>
               <div className="et_pb_module et_pb_text et_pb_text_0_tb_footer et_pb_text_align_left et_pb_bg_layout_light">
-                <div className="et_pb_text_inner">{`${streetAddress} ${addressLocality}, ${addressRegion} ${postalCode}`}</div>
+                <div className="et_pb_text_inner">
+                  {streetAddress}<br />
+                  <span style={{ whiteSpace: "nowrap" }}>{`${addressLocality}, ${addressRegion} ${postalCode}`}</span>
+                </div>
               </div>
               <div className="et_pb_module et_pb_text et_pb_text_1_tb_footer et_clickable et_pb_text_align_left et_pb_bg_layout_light">
                 <div className="et_pb_text_inner">Phone: {business.phone.display}</div>
@@ -981,8 +984,8 @@ export function Footer() {
               <div className="et_pb_module et_pb_text et_pb_text_4_tb_footer et_pb_text_align_left et_pb_bg_layout_light">
                 <div className="et_pb_text_inner">
                   <ul style={{"padding": "0", "display": "flex", "gap": "16px"}}>
-                    <li>{"Privacy Policy"}</li>
-                    <li>{"Terms & Conditions"}</li>
+                    <li><Link href="/privacy-policy">Privacy Policy</Link></li>
+                    <li><Link href="/terms-and-conditions">Terms &amp; Conditions</Link></li>
                     <li><Link href="/sitemap.xml" prefetch={false}>Sitemap</Link></li>
                   </ul>
                 </div>
