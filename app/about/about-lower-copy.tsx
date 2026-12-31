@@ -20,7 +20,7 @@ export function AboutLowerCopy() {
           height={668}
           sizes="(max-width: 767px) 45vw, 21.5vw"
           alt="Map of Connecticut showing cities served by Power Pros"
-          style={{ display: "block", width: "50%", height: "auto", marginBlockStart: "0.6em" }}
+          style={{ display: "block", width: "50%", height: "auto", marginBlockStart: "3em" }}
         />
       </div>
       <div className={styles.serviceBodyCopy}>
