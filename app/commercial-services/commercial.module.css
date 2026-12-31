@@ -111,14 +111,53 @@
   padding: max(44px, 6vw) 5%;
   background: #fff;
   color: #00151e;
+  text-align: center;
 }
 
-.faq ol {
-  display: grid;
-  gap: 12px;
-  list-style: decimal;
-  padding-inline-start: 1.5em;
+.faqQuestions {
+  max-width: 760px;
+  margin: 20px auto 0;
   line-height: 1.6;
+}
+
+.faqQuestions details {
+  border-bottom: 1px solid #dce4e8;
+}
+
+.faqQuestions details:first-child {
+  border-top: 1px solid #dce4e8;
+}
+
+.faqQuestions summary {
+  position: relative;
+  padding: 16px 38px;
+  cursor: pointer;
+  font-weight: 600;
+  list-style: none;
+}
+
+.faqQuestions summary::-webkit-details-marker {
+  display: none;
+}
+
+.faqQuestions summary::after {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: 16px;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--navigation-blue);
+  border-bottom: 2px solid var(--navigation-blue);
+  transform: translateY(-65%) rotate(45deg);
+  content: "";
+}
+
+.faqQuestions details[open] summary::after {
+  transform: translateY(-35%) rotate(225deg);
+}
+
+.faqQuestions details p {
+  padding: 0 16px 16px;
 }
 
 .serviceBodyCopy h2,

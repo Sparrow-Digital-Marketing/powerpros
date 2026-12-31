@@ -80,9 +80,14 @@ export default function CommercialServicesPage() {
       afterQuote={
         <section className={`${styles.faq} ${styles.serviceBodyCopy}`} aria-labelledby="commercial-services-faq">
           <h2 id="commercial-services-faq">FAQs for Commercial Electrical Service in Connecticut</h2>
-          <ol>
-            {faqQuestions.map((question) => <li key={question}>{question}</li>)}
-          </ol>
+          <div className={styles.faqQuestions}>
+            {faqQuestions.map((question) => (
+              <details key={question}>
+                <summary>{question}</summary>
+                <p>TBD from the client</p>
+              </details>
+            ))}
+          </div>
         </section>
       }
     />
