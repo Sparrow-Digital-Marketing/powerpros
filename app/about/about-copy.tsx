@@ -1,5 +1,3 @@
-import Link from "next/link";
-import { business } from "../business";
 import styles from "../commercial-services/commercial.module.css";
 import { ServiceCopy } from "../service-sections";
 
@@ -66,18 +64,6 @@ function AboutVideoCopy() {
       <p>
         We take pride in maintaining organized job sites, communicating with customers and providing competitive pricing without compromising workmanship. Our goal is to build lasting relationships by earning our customers&apos; confidence, one project at a time.
       </p>
-      <h2>Proudly Serving Connecticut</h2>
-      <p>
-        With operations in Meriden and Wallingford, Power Pros Electrical Services serves communities throughout Connecticut, including Hartford, New Haven, Waterbury, Middletown, Cheshire, Hamden, Bristol, New Britain, Bridgeport, Stamford, Norwalk, Danbury, Milford, Fairfield and surrounding towns.
-      </p>
-      <p>
-        From commercial construction in Connecticut&apos;s largest cities to residential improvements in its smaller communities, we bring professional electrical services directly to our customers.
-      </p>
-      <h2>Powering Businesses, Homes and Communities</h2>
-      <p>
-        At Power Pros Electrical Services, our reputation is built on the work we perform and the relationships we develop. We understand that our success depends on the success and satisfaction of our customers.
-      </p>
-      <p>Explore our <Link href="/projects">electrical contracting projects</Link> to learn more about our capabilities and the industries we serve.</p>
     </div>
   );
 }
