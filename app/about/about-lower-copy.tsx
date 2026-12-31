@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { business } from "../business";
 import styles from "../commercial-services/commercial.module.css";
@@ -13,6 +14,14 @@ export function AboutLowerCopy() {
         <p>
           From commercial construction in Connecticut&apos;s largest cities to residential improvements in its smaller communities, we bring professional electrical services directly to our customers.
         </p>
+        <Image
+          src="/media/connecticut001.jpg"
+          width={1000}
+          height={668}
+          sizes="(max-width: 767px) 90vw, 43vw"
+          alt="Map of Connecticut showing cities served by Power Pros"
+          style={{ width: "100%", height: "auto" }}
+        />
       </div>
       <div className={styles.serviceBodyCopy}>
         <h2>Powering Businesses, Homes and Communities</h2>
