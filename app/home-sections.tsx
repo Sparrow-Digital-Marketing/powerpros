@@ -441,7 +441,10 @@ export function FeaturedServices() {
                   <Link href="/commercial-services/bucket-truck">{"Bucket Truck"}</Link>
                 </h4>
                 <div className="et_pb_blurb_description">
-                  <p>{"Bucket truck service gives our electricians access to elevated fixtures and hard-to-reach exterior wiring, including parking lot, site, and building lighting."}</p>
+                  <p>
+                    <Link className="bucket-truck-copy-link" href="/commercial-services/bucket-truck">Bucket truck service</Link>{" "}
+                    gives our electricians access to elevated fixtures and hard-to-reach exterior wiring, including parking lot, site, and building lighting.
+                  </p>
                 </div>
               </div>
             </div>
