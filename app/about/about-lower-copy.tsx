@@ -6,19 +6,6 @@ export function AboutLowerCopy() {
   return (
     <div className={styles.copy}>
       <div className={styles.serviceBodyCopy}>
-        <h2>Commercial Electrical Expertise</h2>
-        <ul>
-          <li>Health and fitness facilities</li>
-          <li>Restaurants and hospitality establishments</li>
-          <li>Retail stores and shopping centers</li>
-          <li>Corporate offices and commercial buildings</li>
-          <li>County and state facilities</li>
-          <li>Manufacturing facilities and warehouses</li>
-          <li>Real estate development projects</li>
-        </ul>
-        <p>
-          Our capabilities include commercial new construction, electrical service upgrades, tenant improvements, surveillance camera installations, energy-efficient lighting and specialized bucket truck services.
-        </p>
         <h2>Proudly Serving Connecticut</h2>
         <p>
           With operations in Meriden and Wallingford, Power Pros Electrical Services serves communities throughout Connecticut, including Hartford, New Haven, Waterbury, Middletown, Cheshire, Hamden, Bristol, New Britain, Bridgeport, Stamford, Norwalk, Danbury, Milford, Fairfield and surrounding towns.
@@ -28,20 +15,6 @@ export function AboutLowerCopy() {
         </p>
       </div>
       <div className={styles.serviceBodyCopy}>
-        <h2>Bringing Professional Electrical Services Home</h2>
-        <p>
-          Homeowners deserve the same level of professionalism and workmanship that commercial customers expect. Our residential electrical services help Connecticut homeowners maintain safe, dependable and efficient electrical systems.
-        </p>
-        <p>
-          From wiring newly constructed homes and upgrading electrical panels to installing interior and exterior lighting, we provide solutions that accommodate modern lifestyles and evolving electrical demands.
-        </p>
-        <h2>Our Commitment to Quality and Safety</h2>
-        <p>
-          Electrical work requires knowledge, precision and accountability. Our licensed electricians focus on safe installations, dependable performance and compliance with applicable electrical codes and regulations.
-        </p>
-        <p>
-          We take pride in maintaining organized job sites, communicating with customers and providing competitive pricing without compromising workmanship. Our goal is to build lasting relationships by earning our customers&apos; confidence, one project at a time.
-        </p>
         <h2>Powering Businesses, Homes and Communities</h2>
         <p>
           At Power Pros Electrical Services, our reputation is built on the work we perform and the relationships we develop. We understand that our success depends on the success and satisfaction of our customers.
