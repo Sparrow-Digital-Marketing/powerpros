@@ -7,7 +7,8 @@
   background-color: var(--navigation-blue) !important;
 }
 
-#main-content .et_pb_text_inner a[href] {
+#main-content .et_pb_text_inner a[href],
+#main-content .home-service-copy-link {
   color: var(--navigation-blue);
   text-decoration: underline;
 }

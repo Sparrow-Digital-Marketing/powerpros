@@ -441,7 +441,10 @@ export function FeaturedServices() {
                   <Link href="/commercial-services/bucket-truck">{"Bucket Truck"}</Link>
                 </h4>
                 <div className="et_pb_blurb_description">
-                  <p>{"Bucket truck service gives our electricians access to elevated fixtures and hard-to-reach exterior wiring, including parking lot, site, and building lighting."}</p>
+                  <p>
+                    <Link className="home-service-copy-link" href="/commercial-services/bucket-truck">Bucket truck service</Link>{" "}
+                    gives our electricians access to elevated fixtures and hard-to-reach exterior wiring, including parking lot, site, and building lighting.
+                  </p>
                 </div>
               </div>
             </div>
@@ -462,7 +465,15 @@ export function FeaturedServices() {
                   <Link href="/commercial-services">{"Commercial Services"}</Link>
                 </h4>
                 <div className="et_pb_blurb_description">
-                  <p>{"We work with general contractors, facility managers, and business owners on tenant fit-outs, new construction, electrical service upgrades, and LED lighting retrofits across Connecticut."}</p>
+                  <p>
+                    We work with{" "}
+                    <Link className="home-service-copy-link" href="/projects/project-management">general contractors, facility managers</Link>
+                    {", and business owners on tenant fit-outs, "}
+                    <Link className="home-service-copy-link" href="/commercial-services/new-build">new construction</Link>
+                    {", "}
+                    <Link className="home-service-copy-link" href="/commercial-services/service-upgrades">electrical service upgrades</Link>
+                    {", and LED lighting retrofits across Connecticut."}
+                  </p>
                 </div>
               </div>
             </div>
