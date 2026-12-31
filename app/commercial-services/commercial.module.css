@@ -107,6 +107,20 @@
   padding-bottom: 0;
 }
 
+.faq {
+  padding: max(44px, 6vw) 5%;
+  background: #fff;
+  color: #00151e;
+}
+
+.faq ol {
+  display: grid;
+  gap: 12px;
+  list-style: decimal;
+  padding-inline-start: 1.5em;
+  line-height: 1.6;
+}
+
 .serviceBodyCopy h2,
 .serviceBodyCopy h3 {
   padding-bottom: 0.5em;
