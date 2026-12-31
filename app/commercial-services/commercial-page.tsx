@@ -32,9 +32,10 @@ function pageDetails(service?: CommercialService) {
 }
 
 export function commercialMetadata(service?: CommercialService): Metadata {
-  const { title, description, url, image } = pageDetails(service);
-  const seoTitle = service && "seoTitle" in service ? service.seoTitle : undefined;
-  const keywords = service && "keywords" in service ? [...service.keywords] : undefined;
+  const page = pageDetails(service);
+  const { title, description, url, image } = page;
+  const seoTitle = "seoTitle" in page ? page.seoTitle : undefined;
+  const keywords = "keywords" in page ? [...page.keywords] : undefined;
   return {
     title: seoTitle ?? `${title} | Power Pros`,
     description,
