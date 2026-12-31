@@ -22,7 +22,7 @@
 }
 
 .standard a {
-  color: #08496a;
+  color: var(--navigation-blue);
 }
 
 .meta {

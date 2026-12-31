@@ -1,4 +1,16 @@
 /* Interaction styles for the Next.js version of the source layout. */
+:root {
+  --navigation-blue: #08496a;
+}
+
+.et_pb_section_0_tb_header.et_pb_section {
+  background-color: var(--navigation-blue) !important;
+}
+
+#main-content .et_pb_text_inner a[href] {
+  color: var(--navigation-blue);
+  text-decoration: underline;
+}
 :focus-visible {
   outline: 2px solid #f0cd33;
   outline-offset: 3px;

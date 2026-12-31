@@ -134,7 +134,7 @@
 }
 
 .serviceBodyCopy a {
-  color: #00151e;
+  color: var(--navigation-blue);
   text-decoration: underline;
 }
 
@@ -160,7 +160,7 @@
 .tiktokLink {
   display: block;
   margin-top: 8px;
-  color: #00151e;
+  color: var(--navigation-blue);
   text-align: center;
   text-decoration: underline;
 }

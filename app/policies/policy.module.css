@@ -29,6 +29,6 @@
 }
 
 .policy a {
-  color: #00151e;
+  color: var(--navigation-blue);
   text-decoration: underline;
 }
