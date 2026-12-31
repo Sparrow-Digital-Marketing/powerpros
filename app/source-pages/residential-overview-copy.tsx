@@ -1,3 +1,4 @@
+import Image from "next/image";
 import styles from "../commercial-services/commercial.module.css";
 
 export function ResidentialOverviewCopy() {
@@ -32,6 +33,22 @@ export function ResidentialOverviewCopy() {
         <p>
           Explore our residential electrical projects to discover our capabilities. Contact us today to discuss your residential electrical needs and request a project estimate.
         </p>
+        <div className={styles.wiringPhotos}>
+          <Image
+            src="/media/residential-electrical-services-001.jpg"
+            alt="Power Pros electrician working with hand tools inside a home under renovation"
+            width={1000}
+            height={650}
+            sizes="(max-width: 479px) 90vw, (max-width: 767px) 45vw, 21vw"
+          />
+          <Image
+            src="/media/residential-electrical-services-002.jpg"
+            alt="Power Pros crew member carrying conduit past work vans at a construction site"
+            width={1000}
+            height={650}
+            sizes="(max-width: 479px) 90vw, (max-width: 767px) 45vw, 21vw"
+          />
+        </div>
       </div>
     </div>
   );
