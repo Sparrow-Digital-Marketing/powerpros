@@ -26,9 +26,10 @@ export function ServiceCopy({
   afterVideo,
 }: {
   children?: ReactNode;
-  video?: { src: string; title: string; tiktokUrl?: string };
+  video?: { src: string; title: string; tiktokUrl?: string; autoplay?: boolean };
   afterVideo?: ReactNode;
 }) {
+  const permissions = "accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen";
   return (
     <div className={styles.copy}>
       {children ?? (
@@ -45,7 +46,7 @@ export function ServiceCopy({
               title={video.title}
               src={video.src}
               loading="lazy"
-              allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+              allow={video.autoplay ? `autoplay; ${permissions}` : permissions}
               allowFullScreen
             />
             {video.tiktokUrl && (

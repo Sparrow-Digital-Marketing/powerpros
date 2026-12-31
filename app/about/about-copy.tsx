@@ -4,8 +4,9 @@ import styles from "../commercial-services/commercial.module.css";
 import { ServiceCopy } from "../service-sections";
 
 const video = {
-  src: "https://www.tiktok.com/player/v1/7719730057857518878?rel=0",
+  src: "https://www.tiktok.com/player/v1/7719730057857518878?rel=0&autoplay=1&force_muted=1",
   title: "Power Pros Electrical Services video on TikTok",
+  autoplay: true,
   tiktokUrl: "https://www.tiktok.com/@power.pros.electri8/video/7719730057857518878",
 };
 
