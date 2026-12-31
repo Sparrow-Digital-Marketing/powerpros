@@ -653,7 +653,7 @@ export function ServiceGrid() {
               </div>
               <div className="et_pb_blurb_container">
                 <h4 className="et_pb_module_header" id="home-card-project-management">
-                  <span>{"Project Mamagement"}</span>
+                  <span>{"Project Management"}</span>
                 </h4>
                 <div className="et_pb_blurb_description">{"Our team can work with your contractors to ensure safe and reliable installation and schedules."}</div>
               </div>
