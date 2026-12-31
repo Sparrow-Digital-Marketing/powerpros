@@ -1,5 +1,7 @@
+import Link from "next/link";
 import { business } from "../business";
 import { commercialMetadata, CommercialPage } from "./commercial-page";
+import { commercialServicePath } from "./content";
 import styles from "./commercial.module.css";
 
 export const metadata = commercialMetadata();
@@ -19,12 +21,30 @@ export default function CommercialServicesPage() {
               From initial construction to electrical system modernization, our commercial electricians deliver dependable solutions designed to support safety, energy efficiency, and business growth.
             </p>
             <ul>
-              <li><strong>Commercial New Construction:</strong> Complete electrical infrastructure, wiring, power distribution, and electrical installations for new commercial buildings.</li>
-              <li><strong>Commercial Service Upgrades:</strong> Electrical panel replacements, increased electrical capacity, and modernized power distribution systems.</li>
-              <li><strong>Commercial Bucket Truck Services:</strong> Elevated electrical installations, parking lot lighting, illuminated signage, and maintenance.</li>
-              <li><strong>Surveillance Camera Installation:</strong> Professional security camera installations that help protect employees, customers, equipment, and commercial properties.</li>
-              <li><strong>Commercial Exterior Lighting:</strong> Energy-efficient outdoor lighting solutions that enhance property appearance, visibility, accessibility, and security.</li>
-              <li><strong>Commercial Interior Lighting:</strong> Customized lighting installations and LED upgrades that improve workplace productivity, customer experiences, and energy efficiency.</li>
+              <li>
+                <strong><Link href={commercialServicePath("new-build")}>Commercial New Construction:</Link></strong>{" "}
+                Complete electrical infrastructure, wiring, power distribution, and electrical installations for new commercial buildings.
+              </li>
+              <li>
+                <strong><Link href={commercialServicePath("service-upgrades")}>Commercial Service Upgrades:</Link></strong>{" "}
+                Electrical panel replacements, increased electrical capacity, and modernized power distribution systems.
+              </li>
+              <li>
+                <strong><Link href={commercialServicePath("bucket-truck")}>Commercial Bucket Truck Services:</Link></strong>{" "}
+                Elevated electrical installations, parking lot lighting, illuminated signage, and maintenance.
+              </li>
+              <li>
+                <strong><Link href={commercialServicePath("surveillance-camera-installation")}>Surveillance Camera Installation:</Link></strong>{" "}
+                Professional security camera installations that help protect employees, customers, equipment, and commercial properties.
+              </li>
+              <li>
+                <strong><Link href={commercialServicePath("exterior-lighting")}>Commercial Exterior Lighting:</Link></strong>{" "}
+                Energy-efficient outdoor lighting solutions that enhance property appearance, visibility, accessibility, and security.
+              </li>
+              <li>
+                <strong><Link href={commercialServicePath("interior-lighting")}>Commercial Interior Lighting:</Link></strong>{" "}
+                Customized lighting installations and LED upgrades that improve workplace productivity, customer experiences, and energy efficiency.
+              </li>
             </ul>
           </div>
           <div className={styles.serviceBodyCopy}>
